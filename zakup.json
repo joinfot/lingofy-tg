@@ -1,6 +1,6 @@
 {
- "offset": 848821544,
- "next_id": 2,
+ "offset": 848821554,
+ "next_id": 3,
  "buys": [
   {
    "id": 1,
@@ -25,6 +25,30 @@
     "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ"
    ],
    "mgid": "legacy-album"
+  },
+  {
+   "id": 2,
+   "ts": "2026-12-04T21:58:10+01:00",
+   "date": "2026-12-04",
+   "name": "Alpha Industries Bomber Jacket",
+   "price": null,
+   "code": null,
+   "photo": "AgACAgIAAxkBAAICdWsTJpDQ2fNMHXbhFOIuOrp_ILNvAAKXJWsbGaZpSDoN2DPYUTvcAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Alpha Industries Bomber Jacket\n\nРозмір: M\nСтан: 9:10, все гуд, потрібно перекрасити воротніки\n\nСтарт: 400\nКрок: 50,100 грн\n\nДоставка: повна оплата — / Нова пошта.\n\nПродавець — @skup_Yurka✅\n\nКінець аукціону через 24 години\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "mgid": "14371341791662338",
+   "photos": [
+    "AgACAgIAAxkBAAICdWsTJpDQ2fNMHXbhFOIuOrp_ILNvAAKXJWsbGaZpSDoN2DPYUTvcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICdmsTJpCzcZUamp85O1mgDKUusWy8AAKYJWsbGaZpSGDBBp_MNCaTAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICd2sTJpAHsVQUC7TkGQIEWdEX-nSgAAKZJWsbGaZpSEpPOLe56zgcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICeGsTJpACrxLXTrBCdFxSNMmOCOTBAAKaJWsbGaZpSFeLJUpRMFPDAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICeWsTJpDr_TXRPpD8SyILOkUvrldXAAKbJWsbGaZpSNr1RUlRy119AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICemsTJpCHN-Kvc3CHxzoJGOZf4X_yAAKcJWsbGaZpSIS4gbTUlZaNAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICe2sTJpB_rebTOBjsuOZ_R1KhA--sAAKdJWsbGaZpSDSdSnf4T7y2AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICfGsTJpDjjfpMunR-macITqsW5IgdAAKeJWsbGaZpSKoRnQ_kYYAHAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ"
+   ]
   }
  ]
 }
