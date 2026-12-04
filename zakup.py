@@ -32,7 +32,7 @@ HELP = (
     "/сегодня — что купил сегодня\n"
     "/последние — последние 10 записей\n"
     "/удали — убрать последнюю запись\n"
-    "/таблица — ссылка на таблицу\n\n"
+    "/таблица — вся таблица закупа\n\n"
     "<b>Пересылка</b>\n"
     "Перешли объявление или кинь фото — запишу одной вещью без цены. "
     "Потом просто пришли число: <code>25</code> — прицеплю цену к ней. "
@@ -161,8 +161,22 @@ def handle_command(state, chat_id, cmd):
         else:
             b = buys.pop()
             say(chat_id, "Удалил: " + fmt(b))
-    elif cmd in ("/таблица", "/csv", "/экспорт"):
-        say(chat_id, f'Таблица закупа: <a href="{CSV_URL}">zakup.csv</a>')
+    elif cmd in ("/таблица", "/csv", "/экспорт", "/все"):
+        if not buys:
+            say(chat_id, "Пока пусто.")
+            return
+        rows, total = [], 0.0
+        for b in buys:
+            total += b["price"] or 0
+            p = money(b["price"]) if b["price"] is not None else "— €"
+            code = f" [{b['code']}]" if b["code"] else ""
+            rows.append(f"#{b['id']} {b['date'][5:]} {p:>10}  {(b['name'] or '?')[:32]}{code}")
+        head = f"<b>Закуп — {len(buys)} вещей на {money(total)}</b>\n\n"
+        body = "\n".join(rows)
+        if len(head) + len(body) > 3800:          # лимит сообщения Telegram
+            body = "…показаны последние 40…\n" + "\n".join(rows[-40:])
+        say(chat_id, head + "<pre>" + body + "</pre>"
+            + f'\n\n<a href="{CSV_URL}">скачать zakup.csv</a>')
     else:
         say(chat_id, "Не знаю такой команды. /help")
 
