@@ -1,5 +1,5 @@
 {
- "offset": 848821555,
+ "offset": 848821556,
  "next_id": 3,
  "buys": [
   {
@@ -25,7 +25,8 @@
     "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ"
    ],
    "mgid": "legacy-album",
-   "cur": "UAH"
+   "cur": "UAH",
+   "eur": 24.37
   },
   {
    "id": 2,
@@ -49,7 +50,13 @@
     "AgACAgIAAxkBAAICe2sTJpB_rebTOBjsuOZ_R1KhA--sAAKdJWsbGaZpSDSdSnf4T7y2AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICfGsTJpDjjfpMunR-macITqsW5IgdAAKeJWsbGaZpSKoRnQ_kYYAHAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ"
-   ]
+   ],
+   "cur": "EUR",
+   "eur": 1200.0
   }
- ]
+ ],
+ "fx": {
+  "t": 1796418115.2545094,
+  "rate": 49.249
+ }
 }

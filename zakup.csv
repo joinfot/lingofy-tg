@@ -1,5 +1,5 @@
-﻿id;дата;вещь;цена_eur;код;откуда;ссылка;исходник
-1;2026-12-04;Alpha Industries Bomber Jacket;1200.00;;LUXURY 💍 AUCTION;;"Alpha Industries Bomber Jacket
+﻿id;дата;вещь;цена;валюта;цена_eur;код;откуда;ссылка;исходник
+1;2026-12-04;Alpha Industries Bomber Jacket;1200.00;UAH;24.37;;LUXURY 💍 AUCTION;;"Alpha Industries Bomber Jacket
 
 Розмір: M
 Стан: 9:10, все гуд, потрібно перекрасити воротніки
@@ -14,7 +14,7 @@
 Кінець аукціону через 24 години
 
 ЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА"
-2;2026-12-04;Alpha Industries Bomber Jacket;1200.00;;LUXURY 💍 AUCTION;;"Alpha Industries Bomber Jacket
+2;2026-12-04;Alpha Industries Bomber Jacket;1200.00;EUR;1200.00;;LUXURY 💍 AUCTION;;"Alpha Industries Bomber Jacket
 
 Розмір: M
 Стан: 9:10, все гуд, потрібно перекрасити воротніки
