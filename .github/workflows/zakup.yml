@@ -1,0 +1,29 @@
+name: zakup-bot
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+    paths: ["zakup.py", ".github/workflows/zakup.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: zakup-bot
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record purchases from bot messages
+        env:
+          ZAKUP_BOT_TOKEN: ${{ secrets.ZAKUP_BOT_TOKEN }}
+        run: python3 zakup.py
+      - name: Save zakup.json / zakup.csv
+        run: |
+          if [ -n "$(git status --porcelain zakup.json zakup.csv)" ]; then
+            git config user.name "zakup-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add zakup.json zakup.csv
+            git commit -m "zakup"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
