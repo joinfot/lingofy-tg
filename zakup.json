@@ -1,126 +1,30 @@
 {
  "offset": 848821544,
- "next_id": 11,
+ "next_id": 2,
  "buys": [
   {
    "id": 1,
    "ts": "2026-12-04T21:47:04+01:00",
    "date": "2026-12-04",
    "name": "Alpha Industries Bomber Jacket",
-   "price": null,
+   "price": 1200.0,
    "code": null,
    "photo": "AgACAgIAAxkBAAICdWsTJpDQ2fNMHXbhFOIuOrp_ILNvAAKXJWsbGaZpSDoN2DPYUTvcAQADAgADeQADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
-   "raw": "Alpha Industries Bomber Jacket\n\nРозмір: M\nСтан: 9:10, все гуд, потрібно перекрасити воротніки\n\nСтарт: 400\nКрок: 50,100 грн\n\nДоставка: повна оплата — / Нова пошта.\n\nПродавець — @skup_Yurka✅\n\nКінець аукціону через 24 години\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА"
-  },
-  {
-   "id": 2,
-   "ts": "2026-12-04T21:47:04+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICdmsTJpCzcZUamp85O1mgDKUusWy8AAKYJWsbGaZpSGDBBp_MNCaTAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 3,
-   "ts": "2026-12-04T21:47:04+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICd2sTJpAHsVQUC7TkGQIEWdEX-nSgAAKZJWsbGaZpSEpPOLe56zgcAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 4,
-   "ts": "2026-12-04T21:47:04+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICeGsTJpACrxLXTrBCdFxSNMmOCOTBAAKaJWsbGaZpSFeLJUpRMFPDAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 5,
-   "ts": "2026-12-04T21:47:05+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICeWsTJpDr_TXRPpD8SyILOkUvrldXAAKbJWsbGaZpSNr1RUlRy119AQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 6,
-   "ts": "2026-12-04T21:47:05+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICemsTJpCHN-Kvc3CHxzoJGOZf4X_yAAKcJWsbGaZpSIS4gbTUlZaNAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 7,
-   "ts": "2026-12-04T21:47:06+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICe2sTJpB_rebTOBjsuOZ_R1KhA--sAAKdJWsbGaZpSDSdSnf4T7y2AQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 8,
-   "ts": "2026-12-04T21:47:06+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICfGsTJpDjjfpMunR-macITqsW5IgdAAKeJWsbGaZpSKoRnQ_kYYAHAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 9,
-   "ts": "2026-12-04T21:47:06+01:00",
-   "date": "2026-12-04",
-   "name": "фото",
-   "price": null,
-   "code": null,
-   "photo": "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ",
-   "link": null,
-   "src": "LUXURY 💍 AUCTION",
-   "raw": "фото"
-  },
-  {
-   "id": 10,
-   "ts": "2026-12-04T21:47:07+01:00",
-   "date": "2026-12-04",
-   "name": "за",
-   "price": 1200.0,
-   "code": null,
-   "photo": null,
-   "link": null,
-   "src": null,
-   "raw": "купил за 1200"
+   "raw": "Alpha Industries Bomber Jacket\n\nРозмір: M\nСтан: 9:10, все гуд, потрібно перекрасити воротніки\n\nСтарт: 400\nКрок: 50,100 грн\n\nДоставка: повна оплата — / Нова пошта.\n\nПродавець — @skup_Yurka✅\n\nКінець аукціону через 24 години\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "photos": [
+    "AgACAgIAAxkBAAICdWsTJpDQ2fNMHXbhFOIuOrp_ILNvAAKXJWsbGaZpSDoN2DPYUTvcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICdmsTJpCzcZUamp85O1mgDKUusWy8AAKYJWsbGaZpSGDBBp_MNCaTAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICd2sTJpAHsVQUC7TkGQIEWdEX-nSgAAKZJWsbGaZpSEpPOLe56zgcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICeGsTJpACrxLXTrBCdFxSNMmOCOTBAAKaJWsbGaZpSFeLJUpRMFPDAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICeWsTJpDr_TXRPpD8SyILOkUvrldXAAKbJWsbGaZpSNr1RUlRy119AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICemsTJpCHN-Kvc3CHxzoJGOZf4X_yAAKcJWsbGaZpSIS4gbTUlZaNAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICe2sTJpB_rebTOBjsuOZ_R1KhA--sAAKdJWsbGaZpSDSdSnf4T7y2AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICfGsTJpDjjfpMunR-macITqsW5IgdAAKeJWsbGaZpSKoRnQ_kYYAHAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICfWsTJpBf5jiqlm9SaGds-F2WhbALAAKfJWsbGaZpSFQs4lfhsiPaAQADAgADeQADPQQ"
+   ],
+   "mgid": "legacy-album"
   }
  ]
 }
