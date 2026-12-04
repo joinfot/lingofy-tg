@@ -1,24 +1,31 @@
 name: zakup-bot
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/5 * * * *"   # страховка: поднимает смену, если предыдущая упала
   push:
     branches: [main]
     paths: ["zakup.py", ".github/workflows/zakup.yml"]
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: zakup-bot
+concurrency:
+  group: zakup-bot
+  cancel-in-progress: false   # новая смена ждёт конца текущей и стартует сразу за ней
 jobs:
   record:
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
-      - name: Record purchases from bot messages
+        with:
+          fetch-depth: 0
+      - name: Listen to @styxzakup_bot (long polling)
         env:
           ZAKUP_BOT_TOKEN: ${{ secrets.ZAKUP_BOT_TOKEN }}
+          LOOP_SECONDS: "3000"
         run: python3 zakup.py
       - name: Save zakup.json / zakup.csv
+        if: always()
         run: |
           if [ -n "$(git status --porcelain zakup.json zakup.csv)" ]; then
             git config user.name "zakup-bot"

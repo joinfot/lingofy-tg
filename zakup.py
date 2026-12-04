@@ -11,6 +11,9 @@ import csv
 import json
 import os
 import re
+import subprocess
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -54,7 +57,7 @@ def api(method, payload):
     req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/{method}",
                                  data=json.dumps(payload).encode(),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=POLL + 20) as r:
         res = json.load(r)
     if not res.get("ok"):
         raise RuntimeError(res)
@@ -350,20 +353,72 @@ def write_csv(state):
                         b["raw"]])
 
 
-def main():
-    state = load()
-    updates = api("getUpdates", {"offset": state["offset"], "timeout": 0,
-                                 "allowed_updates": ["message"]})
+IN_CI = bool(os.environ.get("GITHUB_ACTIONS"))
+LOOP_SECONDS = int(os.environ.get("LOOP_SECONDS", 50 * 60))   # < лимита job'а
+POLL = 50                                                      # long polling, сек
+
+
+def save(state):
+    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    write_csv(state)
+
+
+def git_push():
+    """Сохранить таблицы в репо сразу, а не в конце job'а."""
+    if not IN_CI:
+        return
+    try:
+        if not subprocess.run(["git", "status", "--porcelain", STATE, CSV_FILE],
+                              capture_output=True, text=True).stdout.strip():
+            return
+        subprocess.run(["git", "config", "user.name", "zakup-bot"], check=True)
+        subprocess.run(["git", "config", "user.email",
+                        "bot@users.noreply.github.com"], check=True)
+        subprocess.run(["git", "add", STATE, CSV_FILE], check=True)
+        subprocess.run(["git", "commit", "-q", "-m", "zakup"], check=True)
+        for _ in range(3):
+            if (subprocess.run(["git", "pull", "--rebase", "-q"]).returncode == 0
+                    and subprocess.run(["git", "push", "-q"]).returncode == 0):
+                return
+            time.sleep(5)
+    except Exception as e:
+        print("git push failed:", e)
+
+
+def poll_once(state):
+    """Один длинный опрос. True — если что-то изменилось."""
+    try:
+        updates = api("getUpdates", {"offset": state["offset"], "timeout": POLL,
+                                     "allowed_updates": ["message"]})
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        print("getUpdates:", e)
+        time.sleep(5)
+        return False
     for upd in updates:
         try:
             handle(state, upd)
         except Exception as e:
             print("FAILED update", upd.get("update_id"), e)
         state["offset"] = upd["update_id"] + 1
+    return bool(updates)
+
+
+def main():
+    state = load()
+    if os.environ.get("ZAKUP_ONCE"):
+        poll_once(state)
+        save(state)
+        return
+    started = time.time()
+    seen = 0
+    while time.time() - started < LOOP_SECONDS:
+        if poll_once(state):
+            seen += 1
+            save(state)
+            git_push()
+    save(state)
     total = sum(b["price"] or 0 for b in state["buys"])
-    print(f"обработано {len(updates)}, записей {len(state['buys'])}, на сумму {total:.2f}")
-    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    write_csv(state)
+    print(f"смена окончена: пачек {seen}, записей {len(state['buys'])}, на {total:.2f}")
 
 
 main()
