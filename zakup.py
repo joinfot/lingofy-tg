@@ -41,6 +41,9 @@ HELP = (
 
 CODE_RE = re.compile(r"\b([ABab][Ss]?\d{3,4})\b")
 PURE_PRICE_RE = re.compile(r"^\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)?\s*$", re.I)
+FILLER_RE = re.compile(
+    r"\b(за|купил[аи]?|взял[аи]?|отдал[аи]?|заплатил[аи]?|ушло|вышло|всего|итого|цена|"
+    r"грн|uah|гривен|евро|eur|руб)\b|[€₴]", re.I)
 URL_RE = re.compile(r"https?://\S+")
 ANY_PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)", re.I)
 PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро|e\b)?\s*$", re.I)
@@ -219,7 +222,13 @@ def handle(state, upd):
         return
 
     # «25» или «25 €» отдельным сообщением → цена к последней вещи без цены.
-    pm = PURE_PRICE_RE.match(text) if text and not photo_id else None
+    pm = None
+    if text and not photo_id:
+        pm = PURE_PRICE_RE.match(text)
+        if not pm:
+            stripped = FILLER_RE.sub(" ", text).strip()
+            if len(stripped) <= 12:
+                pm = PURE_PRICE_RE.match(stripped)
     if pm:
         target_id = None
         rep = m.get("reply_to_message")
@@ -239,6 +248,30 @@ def handle(state, upd):
     src = forward_src(m)
     link = (URL_RE.search(text).group(0) if URL_RE.search(text) else None)
 
+    # Альбом приходит отдельными сообщениями с общим media_group_id —
+    # склеиваем в одну вещь, а не плодим «фото» на каждый кадр.
+    mg = m.get("media_group_id")
+    if mg:
+        for b in reversed(state["buys"][-30:]):
+            if b.get("mgid") != mg:
+                continue
+            if photo_id:
+                b.setdefault("photos", []).append(photo_id)
+                b["photo"] = b.get("photo") or photo_id
+            if text and (b["name"] in ("фото", "") or not b["name"]):
+                b["name"] = short_name(text)
+                b["raw"] = text.strip()
+                am = ANY_PRICE_RE.search(text)
+                if am and b["price"] is None:
+                    b["price"] = float(am.group(1).replace(",", "."))
+                cm = CODE_RE.search(text)
+                if cm and not b["code"]:
+                    b["code"] = cm.group(1).upper()
+                say(chat_id, f"📥 Альбом, записал:\n#{b['id']} " + fmt(b)
+                    + ("\n\nНапиши, за сколько купил — просто число."
+                       if b["price"] is None else ""))
+            return
+
     # Пересылка, фото или ссылка — это ОДНА вещь, а не строки.
     if src or photo_id or (link and len(text.splitlines()) > 1):
         price = None
@@ -252,6 +285,9 @@ def handle(state, upd):
         if b is None:
             return
         b["price"] = price
+        if mg:
+            b["mgid"] = mg
+            b["photos"] = [photo_id] if photo_id else []
         if cm:
             b["code"] = cm.group(1).upper()
         head = "📥 Переслано" if src else ("📷 Фото" if photo_id and not text else "🔗 Ссылка")
