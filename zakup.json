@@ -1,6 +1,6 @@
 {
- "offset": 848821591,
- "next_id": 7,
+ "offset": 848821596,
+ "next_id": 8,
  "buys": [
   {
    "id": 3,
@@ -99,6 +99,28 @@
     "AgACAgIAAxkBAAICvmsTLS621qKdtErCVY2qb07rvVjcAAKCJGsbzyxoSKpaQZSkJYTJAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICv2sTLS7Aag7jImCUIYJbWtMYQGyeAAKDJGsbzyxoSJvFaeTp2E1MAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICwGsTLS61d89ZgQ8DCVNYPxlPH1I2AAKEJGsbzyxoSLi0rvszKx1_AQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 7,
+   "ts": "2026-12-04T22:47:39+01:00",
+   "date": "2026-12-04",
+   "name": "Polo Ralph Lauren",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAICxGsTNPu8Kw_xY99QEafh43xOgKN8AAL9JWsb8u9wSI5lFYsvZacoAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Polo Ralph Lauren\n\nРозмір: one size\nСтан: гарний рівномірний фейд\n\nСтарт: 100 грн\nКрок: 50 і більше грн\n\nДоставка: повна оплата — Укрпошта / Нова пошта; накладний відсутній\n\nПродавець — @sergkopa ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше 72 годин від старту\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14371366875954714",
+   "photos": [
+    "AgACAgIAAxkBAAICxGsTNPu8Kw_xY99QEafh43xOgKN8AAL9JWsb8u9wSI5lFYsvZacoAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICxWsTNPsV0tQ43jcJVp59_Eyg2JOiAAL-JWsb8u9wSDsI4wpisYIMAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICxmsTNPtXuYUwpbps1C8Dihyuc5RcAAL_JWsb8u9wSAyluKKUSdSeAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICx2sTNPuYsOwLtCx6O7bPhaeQ6uT3AAMmaxvy73BIoU8YC-OWCikBAAMCAAN5AAM9BA",
+    "AgACAgIAAxkBAAICyGsTNPvC7369GRHds2gHEGJfjmAKAAIBJmsb8u9wSL-6cm8hEQobAQADAgADeQADPQQ"
    ]
   }
  ],
