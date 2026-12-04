@@ -130,6 +130,10 @@ def say(chat_id, text):
                         "disable_web_page_preview": True})
 
 
+def next_id(state):
+    return max((b.get("id") or 0) for b in state["buys"]) + 1 if state["buys"] else 1
+
+
 def load():
     if not os.path.exists(STATE):
         return {"offset": 0, "next_id": 1, "buys": []}
@@ -177,20 +181,20 @@ def parse_line(line):
     return name, price, cur, code
 
 
-def add_buy(state, line, photo_id=None, link=None, src=None, name_override=None):
+def add_buy(state, line, photo_id=None, link=None, src=None, name_override=None,
+            uid=None):
     name, price, cur, code = parse_line(line)
     if name_override is not None:
         name = name_override
     if not name and price is None and not photo_id:
         return None
     now = datetime.now(TZ)
-    buy = {"id": state["next_id"], "ts": now.isoformat(timespec="seconds"),
+    buy = {"id": next_id(state), "uid": uid, "ts": now.isoformat(timespec="seconds"),
            "date": now.strftime("%Y-%m-%d"), "name": name, "price": price,
            "cur": cur or state.get("default_cur", "EUR"),
            "code": code, "photo": photo_id, "link": link, "src": src,
            "raw": line.strip()}
     buy["eur"] = to_eur(state, price, buy["cur"])
-    state["next_id"] += 1
     state["buys"].append(buy)
     return buy
 
@@ -333,7 +337,7 @@ def short_name(text, limit=70):
     return (URL_RE.sub("", text).strip()[:limit] or "пересланное")
 
 
-def handle(state, upd):
+def handle(state, upd, uid=None):
     m = upd.get("message") or upd.get("channel_post")
     if not m or m["chat"]["type"] != "private":
         return
@@ -415,7 +419,7 @@ def handle(state, upd):
         name = short_name(text) if text else "фото"
         cm = CODE_RE.search(text)
         b = add_buy(state, text or "фото", photo_id=photo_id, link=link,
-                    src=src, name_override=name)
+                    src=src, name_override=name, uid=uid)
         if b is None:
             return
         b["price"] = price
@@ -443,7 +447,7 @@ def handle(state, upd):
     for line in text.splitlines():
         if not line.strip():
             continue
-        b = add_buy(state, line)
+        b = add_buy(state, line, uid=f"{uid}:{len(added)}" if uid else None)
         if b:
             added.append(b)
 
@@ -481,7 +485,35 @@ LOOP_SECONDS = int(os.environ.get("LOOP_SECONDS", 50 * 60))   # < лимита j
 POLL = 50                                                      # long polling, сек
 
 
+def key(b):
+    return b.get("uid") or f"{b.get('date')}|{b.get('name')}|{b.get('price')}"
+
+
 def save(state):
+    """Слить своё состояние с тем, что лежит в репо, и только потом писать."""
+    if IN_CI:
+        subprocess.run(["git", "pull", "--rebase", "-q"], capture_output=True)
+    disk = None
+    if os.path.exists(STATE):
+        try:
+            disk = json.load(open(STATE, encoding="utf-8"))
+        except Exception:
+            disk = None
+    if disk and disk.get("buys"):
+        merged = {key(b): b for b in disk["buys"]}
+        for b in state["buys"]:
+            k = key(b)
+            if k in merged:
+                b["id"] = merged[k]["id"]      # номер из репо — он главный
+                merged[k] = b                  # но правки (валюта, цена) применяем
+            else:
+                b["id"] = max((x.get("id") or 0) for x in merged.values()) + 1
+                merged[k] = b
+        state["buys"] = sorted(merged.values(), key=lambda b: b["id"])
+        state["offset"] = max(state.get("offset", 0), disk.get("offset", 0))
+        for s, c in (disk.get("src_cur") or {}).items():
+            state.setdefault("src_cur", {}).setdefault(s, c)
+    state.pop("next_id", None)
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_csv(state)
 
@@ -519,7 +551,7 @@ def poll_once(state):
         return False
     for upd in updates:
         try:
-            handle(state, upd)
+            handle(state, upd, uid=str(upd.get("update_id")))
         except Exception as e:
             print("FAILED update", upd.get("update_id"), e)
         state["offset"] = upd["update_id"] + 1
@@ -527,6 +559,11 @@ def poll_once(state):
 
 
 def main():
+    if IN_CI:
+        subprocess.run(["git", "config", "user.name", "zakup-bot"], capture_output=True)
+        subprocess.run(["git", "config", "user.email",
+                        "bot@users.noreply.github.com"], capture_output=True)
+        subprocess.run(["git", "pull", "--rebase", "-q"], capture_output=True)
     state = load()
     if os.environ.get("ZAKUP_ONCE"):
         poll_once(state)

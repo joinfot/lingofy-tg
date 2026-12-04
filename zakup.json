@@ -1,6 +1,5 @@
 {
  "offset": 848821597,
- "next_id": 8,
  "buys": [
   {
    "id": 3,
@@ -122,6 +121,21 @@
     "AgACAgIAAxkBAAICx2sTNPuYsOwLtCx6O7bPhaeQ6uT3AAMmaxvy73BIoU8YC-OWCikBAAMCAAN5AAM9BA",
     "AgACAgIAAxkBAAICyGsTNPvC7369GRHds2gHEGJfjmAKAAIBJmsb8u9wSL-6cm8hEQobAQADAgADeQADPQQ"
    ]
+  },
+  {
+   "id": 8,
+   "uid": "manual-dior",
+   "ts": "2026-12-04T23:35:00+01:00",
+   "date": "2026-12-04",
+   "name": "Vintage 90s Dior Merino Wool - Cashmere Scarf",
+   "price": 1600.0,
+   "cur": "UAH",
+   "eur": 32.49,
+   "code": null,
+   "photo": null,
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Vintage 90s Dior Merino Wool - Cashmere Scarf Legit✅"
   }
  ],
  "fx": {
