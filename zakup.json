@@ -86,13 +86,13 @@
    "date": "2026-12-04",
    "name": "Polo Ralph Lauren Skarf",
    "price": 650.0,
-   "cur": "EUR",
+   "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAICvWsTLS4Zflm5anHs5vWSgHHqKVJoAAKBJGsbzyxoSGxj45rxWsdRAQADAgADeQADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
    "raw": "Polo Ralph Lauren Skarf\n\nРозмір: one size\nСтан: на фото\n\nСтарт: 200\nКрок: 25-50+\n\nДоставка: Нова пошта, укрпошта; повна оплата\n\nПродавець — @Lutsik_store_Lviv ☑️\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше ніж 72 години після початку аукціону\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": 650.0,
+   "eur": 13.2,
    "mgid": "14371350902153874",
    "photos": [
     "AgACAgIAAxkBAAICvWsTLS4Zflm5anHs5vWSgHHqKVJoAAKBJGsbzyxoSGxj45rxWsdRAQADAgADeQADPQQ",
@@ -105,5 +105,8 @@
  "fx": {
   "t": 1796418115.2545094,
   "rate": 49.249
+ },
+ "src_cur": {
+  "LUXURY 💍 AUCTION": "UAH"
  }
 }

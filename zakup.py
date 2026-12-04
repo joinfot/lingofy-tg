@@ -35,7 +35,8 @@ HELP = (
     "/сегодня — что купил сегодня\n"
     "/последние — последние 10 записей\n"
     "/удали — убрать последнюю запись\n"
-    "/валюта — переключить валюту по умолчанию\n"
+    "/грн, /евро — перевести последнюю запись (или /грн 6)\n"
+    "/валюта — валюта по умолчанию\n"
     "/таблица — вся таблица закупа\n\n"
     "<b>Пересылка</b>\n"
     "Перешли объявление или кинь фото — запишу одной вещью без цены. "
@@ -47,6 +48,8 @@ CODE_RE = re.compile(r"\b([ABab][Ss]?\d{3,4})\b")
 PURE_PRICE_RE = re.compile(r"^\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)?\s*$", re.I)
 UAH_RE = re.compile(r"(?:₴|\bгрн\b|\bгривен\b|\bгривень\b|\buah\b)", re.I)
 EUR_RE = re.compile(r"(?:€|\beur\b|\bевро\b)", re.I)
+UA_POST_RE = re.compile(
+    r"(нова\s*пошта|укрпошта|продавець|розмір|стан:|старт:|крок:|аукціон|олх|olx)", re.I)
 FILLER_RE = re.compile(
     r"\b(за|купил[аи]?|взял[аи]?|отдал[аи]?|заплатил[аи]?|ушло|вышло|всего|итого|цена|"
     r"грн|uah|гривен|евро|eur|руб)\b|[€₴]", re.I)
@@ -62,6 +65,24 @@ def detect_cur(text):
         return "UAH"
     if EUR_RE.search(text or ""):
         return "EUR"
+    return None
+
+
+def guess_cur(state, text, src=None):
+    """Явная валюта → украинские маркеры → валюта этого канала → по умолчанию."""
+    explicit = detect_cur(text)
+    if explicit:
+        if src:
+            state.setdefault("src_cur", {})[src] = explicit   # запоминаем канал
+        return explicit
+    if UA_POST_RE.search(text or ""):
+        if src:
+            state.setdefault("src_cur", {})[src] = "UAH"
+        return "UAH"
+    if src:
+        known = state.get("src_cur", {}).get(src)
+        if known:
+            return known
     return None
 
 
@@ -193,7 +214,7 @@ def fmt(b):
     return " — ".join(bits)
 
 
-def handle_command(state, chat_id, cmd):
+def handle_command(state, chat_id, cmd, arg=None):
     now = datetime.now(TZ)
     buys = state["buys"]
     if cmd in ("/start", "/help", "/помощь"):
@@ -248,6 +269,20 @@ def handle_command(state, chat_id, cmd):
             body = "…показаны последние 40…\n" + "\n".join(rows[-40:])
         say(chat_id, head + "<pre>" + body + "</pre>"
             + f'\n\n<a href="{CSV_URL}">скачать zakup.csv</a>')
+    elif cmd in ("/грн", "/uah", "/евро", "/eur"):
+        want = "UAH" if cmd in ("/грн", "/uah") else "EUR"
+        b = buys[-1] if buys else None
+        if arg and arg.isdigit():
+            b = next((x for x in buys if x["id"] == int(arg)), None)
+        if not b:
+            say(chat_id, "Нет такой записи.")
+            return
+        b["cur"] = want
+        b["eur"] = to_eur(state, b["price"], want)
+        if b.get("src"):
+            state.setdefault("src_cur", {})[b["src"]] = want
+        say(chat_id, f"Перевёл в {want}:\n#{b['id']} " + fmt(b)
+            + f"\n\nЗа {now.strftime('%m.%Y')}: {money(month_total(state, now.strftime('%Y-%m')))}")
     elif cmd in ("/валюта", "/cur"):
         cur = state.get("default_cur", "EUR")
         state["default_cur"] = "UAH" if cur == "EUR" else "EUR"
@@ -308,7 +343,9 @@ def handle(state, upd):
     now = datetime.now(TZ)
 
     if text.startswith("/"):
-        handle_command(state, chat_id, text.split()[0].split("@")[0].lower())
+        parts = text.split()
+        handle_command(state, chat_id, parts[0].split("@")[0].lower(),
+                       parts[1] if len(parts) > 1 else None)
         return
 
     # «25» или «25 €» отдельным сообщением → цена к последней вещи без цены.
@@ -353,7 +390,7 @@ def handle(state, upd):
             if text and (b["name"] in ("фото", "") or not b["name"]):
                 b["name"] = short_name(text)
                 b["raw"] = text.strip()
-                c2 = detect_cur(text)
+                c2 = guess_cur(state, text, b.get("src"))
                 if c2:
                     b["cur"] = c2
                 am = ANY_PRICE_RE.search(text)
@@ -371,7 +408,7 @@ def handle(state, upd):
     # Пересылка, фото или ссылка — это ОДНА вещь, а не строки.
     if src or photo_id or (link and len(text.splitlines()) > 1):
         price = None
-        cur = detect_cur(text)
+        cur = guess_cur(state, text, src)
         am = ANY_PRICE_RE.search(text)
         if am:
             price = float(am.group(1).replace(",", "."))
