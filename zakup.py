@@ -34,7 +34,7 @@ HELP = (
     "/итог — сколько потрачено всего и за месяц\n"
     "/сегодня — что купил сегодня\n"
     "/последние — последние 10 записей\n"
-    "/удали — убрать последнюю запись\n"
+    "/удали — убрать последнюю (или /удали 4)\n"
     "/грн, /евро — перевести последнюю запись (или /грн 6)\n"
     "/валюта — валюта по умолчанию\n"
     "/таблица — вся таблица закупа\n\n"
@@ -128,6 +128,13 @@ def api(method, payload):
 def say(chat_id, text):
     api("sendMessage", {"chat_id": chat_id, "text": text, "parse_mode": "HTML",
                         "disable_web_page_preview": True})
+
+
+def renumber(state):
+    """Пересчитать номера подряд с 1 — чтобы в таблице не было дырок."""
+    for i, b in enumerate(sorted(state["buys"], key=lambda x: x.get("ts") or ""), 1):
+        b["id"] = i
+    state["buys"] = sorted(state["buys"], key=lambda b: b["id"])
 
 
 def next_id(state):
@@ -252,11 +259,20 @@ def handle_command(state, chat_id, cmd, arg=None):
         else:
             say(chat_id, "<b>Последние</b>\n" + "\n".join(f"#{b['id']} " + fmt(b) for b in rows))
     elif cmd in ("/удали", "/отмена", "/undo"):
-        if not buys:
+        if arg and arg.isdigit():
+            b = next((x for x in buys if x["id"] == int(arg)), None)
+            if not b:
+                say(chat_id, f"Записи #{arg} нет.")
+                return
+            buys.remove(b)
+            renumber(state)
+            say(chat_id, "Удалил: " + fmt(b) + f"\nОсталось {len(buys)}, номера пересчитаны.")
+        elif not buys:
             say(chat_id, "Удалять нечего.")
         else:
             b = buys.pop()
-            say(chat_id, "Удалил: " + fmt(b))
+            renumber(state)
+            say(chat_id, "Удалил: " + fmt(b) + f"\nОсталось {len(buys)}, номера пересчитаны.")
     elif cmd in ("/таблица", "/csv", "/экспорт", "/все"):
         if not buys:
             say(chat_id, "Пока пусто.")
