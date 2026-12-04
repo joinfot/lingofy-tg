@@ -1,6 +1,6 @@
 {
- "offset": 848821575,
- "next_id": 5,
+ "offset": 848821585,
+ "next_id": 6,
  "buys": [
   {
    "id": 3,
@@ -51,6 +51,33 @@
     "AgACAgIAAxkBAAICqmsTK_8WAfXyIQtm1cnUgf65zHRtAAJwKWsb0oFxSOdXhbw31WzJAQADAgADdwADPQQ",
     "AgACAgIAAxkBAAICq2sTK_8Smhw8ujZWrM4aq1j13XpQAAJxKWsb0oFxSFJzktHA4awNAQADAgADdwADPQQ",
     "AgACAgIAAxkBAAICrGsTK_-afurLNZokU04nnAQciERsAAJyKWsb0oFxSJPE52mIzsGeAQADAgADdwADPQQ"
+   ]
+  },
+  {
+   "id": 5,
+   "ts": "2026-12-04T22:13:39+01:00",
+   "date": "2026-12-04",
+   "name": "Barbour International Куртка Бомбер З Наповнювачем Fibredown",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAICsGsTLQNRLwxQ8TmhuqCYUutulGIJAAJgGWsbbcsJSl30bC9ullH1AQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Barbour International Куртка Бомбер З Наповнювачем Fibredown\n\nРозмір: 40\nСтан: 8/10\nвигорів манжет позаду\n\nСтарт: 100 грн\nКрок: 50 грн\n\nДоставка: повна оплата — Нова пошта, OLX / накладений платіж за домовленістю\n\nПродавець — @vadym_hnm☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14371350557908666",
+   "photos": [
+    "AgACAgIAAxkBAAICsGsTLQNRLwxQ8TmhuqCYUutulGIJAAJgGWsbbcsJSl30bC9ullH1AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICsWsTLQM3jmTg2bUcQsIYjg1jwgiPAAJhGWsbbcsJSjzqQIQD1_OhAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICsmsTLQPdVF2xb8yy60_2-TUz7G4qAAJiGWsbbcsJSjfQPlHrgqHnAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICs2sTLQPvWas5f6EVqjLLtaapYm7cAAJjGWsbbcsJStI_IisAAVT21gEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAICtGsTLQMxWWzGy5hHxYbLTLY2M_zfAAJkGWsbbcsJSrnCGMrWTeuAAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICtWsTLQMy4gTmkCLXbrr04fPpNCwBAAJlGWsbbcsJSriW1sEDsCRAAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICtmsTLQNqH0dJhbYCfSVQtN6G6mvbAAJmGWsbbcsJSlre6d5qHNCXAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICt2sTLQO_PR2443mIdoshCrAohQVwAAJnGWsbbcsJSoJyWFF1bImmAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICuGsTLQPjpYkJS-PAYdscn3xkxTLaAAJoGWsbbcsJSlFRy5d5MJp4AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICuWsTLQPj0OoCT6OKwmsxM6Vvs4tWAAJpGWsbbcsJStFLSBqGWeWIAQADAgADeQADPQQ"
    ]
   }
  ],
