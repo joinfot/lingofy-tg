@@ -1,6 +1,6 @@
 {
- "offset": 848821586,
- "next_id": 6,
+ "offset": 848821590,
+ "next_id": 7,
  "buys": [
   {
    "id": 3,
@@ -78,6 +78,27 @@
     "AgACAgIAAxkBAAICt2sTLQO_PR2443mIdoshCrAohQVwAAJnGWsbbcsJSoJyWFF1bImmAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICuGsTLQPjpYkJS-PAYdscn3xkxTLaAAJoGWsbbcsJSlFRy5d5MJp4AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAICuWsTLQPj0OoCT6OKwmsxM6Vvs4tWAAJpGWsbbcsJStFLSBqGWeWIAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 6,
+   "ts": "2026-12-04T22:14:22+01:00",
+   "date": "2026-12-04",
+   "name": "Polo Ralph Lauren Skarf",
+   "price": null,
+   "cur": "EUR",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAICvWsTLS4Zflm5anHs5vWSgHHqKVJoAAKBJGsbzyxoSGxj45rxWsdRAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Polo Ralph Lauren Skarf\n\nРозмір: one size\nСтан: на фото\n\nСтарт: 200\nКрок: 25-50+\n\nДоставка: Нова пошта, укрпошта; повна оплата\n\nПродавець — @Lutsik_store_Lviv ☑️\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше ніж 72 години після початку аукціону\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14371350902153874",
+   "photos": [
+    "AgACAgIAAxkBAAICvWsTLS4Zflm5anHs5vWSgHHqKVJoAAKBJGsbzyxoSGxj45rxWsdRAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICvmsTLS621qKdtErCVY2qb07rvVjcAAKCJGsbzyxoSKpaQZSkJYTJAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICv2sTLS7Aag7jImCUIYJbWtMYQGyeAAKDJGsbzyxoSJvFaeTp2E1MAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAICwGsTLS61d89ZgQ8DCVNYPxlPH1I2AAKEJGsbzyxoSLi0rvszKx1_AQADAgADeQADPQQ"
    ]
   }
  ],
