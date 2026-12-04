@@ -35,6 +35,7 @@ HELP = (
     "/сегодня — что купил сегодня\n"
     "/последние — последние 10 записей\n"
     "/удали — убрать последнюю запись\n"
+    "/валюта — переключить валюту по умолчанию\n"
     "/таблица — вся таблица закупа\n\n"
     "<b>Пересылка</b>\n"
     "Перешли объявление или кинь фото — запишу одной вещью без цены. "
@@ -44,6 +45,8 @@ HELP = (
 
 CODE_RE = re.compile(r"\b([ABab][Ss]?\d{3,4})\b")
 PURE_PRICE_RE = re.compile(r"^\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)?\s*$", re.I)
+UAH_RE = re.compile(r"(?:₴|\bгрн\b|\bгривен\b|\bгривень\b|\buah\b)", re.I)
+EUR_RE = re.compile(r"(?:€|\beur\b|\bевро\b)", re.I)
 FILLER_RE = re.compile(
     r"\b(за|купил[аи]?|взял[аи]?|отдал[аи]?|заплатил[аи]?|ушло|вышло|всего|итого|цена|"
     r"грн|uah|гривен|евро|eur|руб)\b|[€₴]", re.I)
@@ -51,6 +54,43 @@ URL_RE = re.compile(r"https?://\S+")
 ANY_PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)", re.I)
 PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро|e\b)?\s*$", re.I)
 NOISE_RE = re.compile(r"^(купил[аи]?|взял[аи]?|заказал[аи]?|брал[аи]?)\s+", re.I)
+
+
+def detect_cur(text):
+    """Валюта из текста: UAH / EUR / None, если не сказано."""
+    if UAH_RE.search(text or ""):
+        return "UAH"
+    if EUR_RE.search(text or ""):
+        return "EUR"
+    return None
+
+
+def uah_per_eur(state):
+    """Сколько гривен в евро. Курс monobank, кэш на 6 часов прямо в состоянии."""
+    fx = state.setdefault("fx", {})
+    if fx.get("rate") and time.time() - fx.get("t", 0) < 6 * 3600:
+        return fx["rate"]
+    try:
+        req = urllib.request.Request("https://api.monobank.ua/bank/currency",
+                                     headers={"User-Agent": "zakup-bot"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.load(r)
+        row = next(x for x in data
+                   if x.get("currencyCodeA") == 978 and x.get("currencyCodeB") == 980)
+        rate = float(row.get("rateSell") or row.get("rateCross"))
+        fx.update(t=time.time(), rate=rate)
+        return rate
+    except Exception as e:
+        print("курс не получен:", e)
+        return fx.get("rate") or float(os.environ.get("UAH_PER_EUR", 48.0))
+
+
+def to_eur(state, amount, cur):
+    if amount is None:
+        return None
+    if (cur or "EUR").upper() == "UAH":
+        return round(amount / uah_per_eur(state), 2)
+    return round(amount, 2)
 
 
 def api(method, payload):
@@ -70,18 +110,37 @@ def say(chat_id, text):
 
 
 def load():
-    if os.path.exists(STATE):
-        return json.load(open(STATE, encoding="utf-8"))
-    return {"offset": 0, "next_id": 1, "buys": []}
+    if not os.path.exists(STATE):
+        return {"offset": 0, "next_id": 1, "buys": []}
+    state = json.load(open(STATE, encoding="utf-8"))
+    for b in state.get("buys", []):          # досчитываем евро старым записям
+        b.setdefault("cur", "EUR")
+        if b.get("price") is not None and b.get("eur") is None:
+            b["eur"] = to_eur(state, b["price"], b["cur"])
+    return state
 
 
-def money(x):
-    return f"{x:.2f}".replace(".", ",") + " €"
+def money(x, cur="EUR"):
+    s = f"{x:.2f}".replace(".", ",")
+    return s + (" ₴" if (cur or "EUR").upper() == "UAH" else " €")
+
+
+def price_str(b):
+    """«1200,00 ₴ (≈ 25,40 €)» или просто «25,00 €»."""
+    if b["price"] is None:
+        return "цена не указана"
+    if (b.get("cur") or "EUR").upper() == "UAH":
+        eur = b.get("eur")
+        tail = f" (≈ {money(eur)})" if eur is not None else ""
+        return money(b["price"], "UAH") + tail
+    return money(b["price"])
 
 
 def parse_line(line):
-    """Строка → (название, цена или None, код или None)."""
-    line = NOISE_RE.sub("", line.strip())
+    """Строка → (название, цена, валюта, код)."""
+    cur = detect_cur(line)
+    # убираем «грн»/«€» до разбора цены, иначе число перестаёт быть последним
+    line = UAH_RE.sub(" ", EUR_RE.sub(" ", NOISE_RE.sub("", line.strip())))
     code = None
     m = CODE_RE.search(line)
     if m:
@@ -92,12 +151,13 @@ def parse_line(line):
     if m:
         price = float(m.group(1).replace(",", "."))
         line = line[:m.start()].strip()
-    name = re.sub(r"[\s,;·-]+$", "", line).strip()
-    return name, price, code
+    name = re.sub(r"\s{2,}", " ", line)
+    name = re.sub(r"[\s,;·-]+$", "", name).strip()
+    return name, price, cur, code
 
 
 def add_buy(state, line, photo_id=None, link=None, src=None, name_override=None):
-    name, price, code = parse_line(line)
+    name, price, cur, code = parse_line(line)
     if name_override is not None:
         name = name_override
     if not name and price is None and not photo_id:
@@ -105,23 +165,27 @@ def add_buy(state, line, photo_id=None, link=None, src=None, name_override=None)
     now = datetime.now(TZ)
     buy = {"id": state["next_id"], "ts": now.isoformat(timespec="seconds"),
            "date": now.strftime("%Y-%m-%d"), "name": name, "price": price,
+           "cur": cur or state.get("default_cur", "EUR"),
            "code": code, "photo": photo_id, "link": link, "src": src,
            "raw": line.strip()}
+    buy["eur"] = to_eur(state, price, buy["cur"])
     state["next_id"] += 1
     state["buys"].append(buy)
     return buy
 
 
+def eur_of(b):
+    if b.get("eur") is not None:
+        return b["eur"]
+    return 0 if b["price"] is None or (b.get("cur") or "EUR").upper() == "UAH" else b["price"]
+
+
 def month_total(state, ym):
-    return sum(b["price"] or 0 for b in state["buys"] if b["date"].startswith(ym))
+    return sum(eur_of(b) for b in state["buys"] if b["date"].startswith(ym))
 
 
 def fmt(b):
-    bits = [b["name"] or "(без названия)"]
-    if b["price"] is not None:
-        bits.append(money(b["price"]))
-    else:
-        bits.append("цена не указана")
+    bits = [b["name"] or "(без названия)", price_str(b)]
     if b["code"]:
         bits.append(b["code"])
     if b.get("src"):
@@ -135,11 +199,15 @@ def handle_command(state, chat_id, cmd):
     if cmd in ("/start", "/help", "/помощь"):
         say(chat_id, HELP)
     elif cmd in ("/итог", "/total", "/itog"):
-        total = sum(b["price"] or 0 for b in buys)
+        total = sum(eur_of(b) for b in buys)
         this = month_total(state, now.strftime("%Y-%m"))
+        uah = [b for b in buys if (b.get("cur") or "EUR").upper() == "UAH"]
         no_price = sum(1 for b in buys if b["price"] is None)
         txt = (f"<b>Закуп</b>\nВсего: {len(buys)} вещей на {money(total)}\n"
                f"В этом месяце: {money(this)}")
+        if uah:
+            txt += (f"\nИз них в гривне: {len(uah)} шт. по курсу "
+                    f"{uah_per_eur(state):.2f} ₴/€")
         if no_price:
             txt += f"\n⚠️ Без цены: {no_price} шт."
         say(chat_id, txt)
@@ -149,7 +217,7 @@ def handle_command(state, chat_id, cmd):
         if not rows:
             say(chat_id, "Сегодня пусто.")
         else:
-            s = sum(b["price"] or 0 for b in rows)
+            s = sum(eur_of(b) for b in rows)
             say(chat_id, "<b>Сегодня</b>\n" + "\n".join("• " + fmt(b) for b in rows)
                 + f"\n\nИтого: {money(s)}")
     elif cmd in ("/последние", "/last"):
@@ -170,8 +238,8 @@ def handle_command(state, chat_id, cmd):
             return
         rows, total = [], 0.0
         for b in buys:
-            total += b["price"] or 0
-            p = money(b["price"]) if b["price"] is not None else "— €"
+            total += eur_of(b)
+            p = price_str(b) if b["price"] is not None else "— €"
             code = f" [{b['code']}]" if b["code"] else ""
             rows.append(f"#{b['id']} {b['date'][5:]} {p:>10}  {(b['name'] or '?')[:32]}{code}")
         head = f"<b>Закуп — {len(buys)} вещей на {money(total)}</b>\n\n"
@@ -180,6 +248,11 @@ def handle_command(state, chat_id, cmd):
             body = "…показаны последние 40…\n" + "\n".join(rows[-40:])
         say(chat_id, head + "<pre>" + body + "</pre>"
             + f'\n\n<a href="{CSV_URL}">скачать zakup.csv</a>')
+    elif cmd in ("/валюта", "/cur"):
+        cur = state.get("default_cur", "EUR")
+        state["default_cur"] = "UAH" if cur == "EUR" else "EUR"
+        say(chat_id, f"Валюта по умолчанию: <b>{state['default_cur']}</b>. "
+                     "Если в сообщении есть «грн» или «€» — она важнее.")
     else:
         say(chat_id, "Не знаю такой команды. /help")
 
@@ -258,6 +331,8 @@ def handle(state, upd):
             say(chat_id, "Не к чему прицепить цену — сначала кинь вещь.")
             return
         b["price"] = float(pm.group(1).replace(",", "."))
+        b["cur"] = detect_cur(text) or b.get("cur") or state.get("default_cur", "EUR")
+        b["eur"] = to_eur(state, b["price"], b["cur"])
         say(chat_id, f"💶 Цена записана:\n#{b['id']} " + fmt(b)
             + f"\n\nЗа {now.strftime('%m.%Y')}: {money(month_total(state, now.strftime('%Y-%m')))}")
         return
@@ -278,9 +353,13 @@ def handle(state, upd):
             if text and (b["name"] in ("фото", "") or not b["name"]):
                 b["name"] = short_name(text)
                 b["raw"] = text.strip()
+                c2 = detect_cur(text)
+                if c2:
+                    b["cur"] = c2
                 am = ANY_PRICE_RE.search(text)
                 if am and b["price"] is None:
                     b["price"] = float(am.group(1).replace(",", "."))
+                b["eur"] = to_eur(state, b["price"], b["cur"])
                 cm = CODE_RE.search(text)
                 if cm and not b["code"]:
                     b["code"] = cm.group(1).upper()
@@ -292,6 +371,7 @@ def handle(state, upd):
     # Пересылка, фото или ссылка — это ОДНА вещь, а не строки.
     if src or photo_id or (link and len(text.splitlines()) > 1):
         price = None
+        cur = detect_cur(text)
         am = ANY_PRICE_RE.search(text)
         if am:
             price = float(am.group(1).replace(",", "."))
@@ -302,6 +382,9 @@ def handle(state, upd):
         if b is None:
             return
         b["price"] = price
+        if cur:
+            b["cur"] = cur
+        b["eur"] = to_eur(state, price, b["cur"])
         if mg:
             b["mgid"] = mg
             b["photos"] = [photo_id] if photo_id else []
@@ -331,7 +414,7 @@ def handle(state, upd):
         say(chat_id, "Не разобрал. Напиши: вещь и цену, например <code>барбур куртка 25</code>")
         return
 
-    s = sum(b["price"] or 0 for b in added)
+    s = sum(eur_of(b) for b in added)
     lines = [f"✅ Записал {len(added)}:" if len(added) > 1 else "✅ Записал:"]
     lines += [f"#{b['id']} " + fmt(b) for b in added]
     if len(added) > 1:
@@ -345,10 +428,13 @@ def handle(state, upd):
 def write_csv(state):
     with open(CSV_FILE, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["id", "дата", "вещь", "цена_eur", "код", "откуда", "ссылка", "исходник"])
+        w.writerow(["id", "дата", "вещь", "цена", "валюта", "цена_eur", "код",
+                    "откуда", "ссылка", "исходник"])
         for b in state["buys"]:
             w.writerow([b["id"], b["date"], b["name"],
                         ("" if b["price"] is None else f"{b['price']:.2f}"),
+                        b.get("cur") or "EUR",
+                        ("" if b.get("eur") is None else f"{b['eur']:.2f}"),
                         b["code"] or "", b.get("src") or "", b.get("link") or "",
                         b["raw"]])
 
