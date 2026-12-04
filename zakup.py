@@ -32,10 +32,17 @@ HELP = (
     "/сегодня — что купил сегодня\n"
     "/последние — последние 10 записей\n"
     "/удали — убрать последнюю запись\n"
-    "/таблица — ссылка на таблицу"
+    "/таблица — ссылка на таблицу\n\n"
+    "<b>Пересылка</b>\n"
+    "Перешли объявление или кинь фото — запишу одной вещью без цены. "
+    "Потом просто пришли число: <code>25</code> — прицеплю цену к ней. "
+    "Хочешь поправить старую запись — ответь на её сообщение числом."
 )
 
 CODE_RE = re.compile(r"\b([ABab][Ss]?\d{3,4})\b")
+PURE_PRICE_RE = re.compile(r"^\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)?\s*$", re.I)
+URL_RE = re.compile(r"https?://\S+")
+ANY_PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро)", re.I)
 PRICE_RE = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|евро|e\b)?\s*$", re.I)
 NOISE_RE = re.compile(r"^(купил[аи]?|взял[аи]?|заказал[аи]?|брал[аи]?)\s+", re.I)
 
@@ -83,14 +90,17 @@ def parse_line(line):
     return name, price, code
 
 
-def add_buy(state, line, photo_id=None):
+def add_buy(state, line, photo_id=None, link=None, src=None, name_override=None):
     name, price, code = parse_line(line)
-    if not name and price is None:
+    if name_override is not None:
+        name = name_override
+    if not name and price is None and not photo_id:
         return None
     now = datetime.now(TZ)
     buy = {"id": state["next_id"], "ts": now.isoformat(timespec="seconds"),
            "date": now.strftime("%Y-%m-%d"), "name": name, "price": price,
-           "code": code, "photo": photo_id, "raw": line.strip()}
+           "code": code, "photo": photo_id, "link": link, "src": src,
+           "raw": line.strip()}
     state["next_id"] += 1
     state["buys"].append(buy)
     return buy
@@ -108,6 +118,8 @@ def fmt(b):
         bits.append("цена не указана")
     if b["code"]:
         bits.append(b["code"])
+    if b.get("src"):
+        bits.append("из " + b["src"])
     return " — ".join(bits)
 
 
@@ -152,6 +164,47 @@ def handle_command(state, chat_id, cmd):
         say(chat_id, "Не знаю такой команды. /help")
 
 
+def forward_src(m):
+    """Откуда переслано — имя канала/чата/человека, или None если не пересылка."""
+    o = m.get("forward_origin") or {}
+    if o:
+        ch = o.get("chat") or o.get("sender_chat") or {}
+        if ch.get("title"):
+            return ch["title"]
+        u = o.get("sender_user") or {}
+        nm = " ".join(x for x in [u.get("first_name"), u.get("last_name")] if x)
+        return nm or o.get("sender_user_name") or "пересылки"
+    if m.get("forward_from_chat"):
+        return m["forward_from_chat"].get("title") or "канала"
+    if m.get("forward_from"):
+        u = m["forward_from"]
+        return " ".join(x for x in [u.get("first_name"), u.get("last_name")] if x) or "пересылки"
+    if m.get("forward_sender_name"):
+        return m["forward_sender_name"]
+    return None
+
+
+def open_buy(state, target_id=None):
+    """Последняя запись без цены (или запись по номеру)."""
+    if target_id is not None:
+        for b in state["buys"]:
+            if b["id"] == target_id:
+                return b
+        return None
+    for b in reversed(state["buys"]):
+        if b["price"] is None:
+            return b
+    return None
+
+
+def short_name(text, limit=70):
+    for line in text.splitlines():
+        line = URL_RE.sub("", line).strip(" -–—•·|")
+        if len(line) >= 3:
+            return line[:limit].strip()
+    return (URL_RE.sub("", text).strip()[:limit] or "пересланное")
+
+
 def handle(state, upd):
     m = upd.get("message") or upd.get("channel_post")
     if not m or m["chat"]["type"] != "private":
@@ -159,21 +212,65 @@ def handle(state, upd):
     chat_id = m["chat"]["id"]
     photo_id = m["photo"][-1]["file_id"] if m.get("photo") else None
     text = (m.get("text") or m.get("caption") or "").strip()
+    now = datetime.now(TZ)
 
     if text.startswith("/"):
         handle_command(state, chat_id, text.split()[0].split("@")[0].lower())
         return
 
+    # «25» или «25 €» отдельным сообщением → цена к последней вещи без цены.
+    pm = PURE_PRICE_RE.match(text) if text and not photo_id else None
+    if pm:
+        target_id = None
+        rep = m.get("reply_to_message")
+        if rep:
+            rm = re.search(r"#(\d+)", rep.get("text") or rep.get("caption") or "")
+            if rm:
+                target_id = int(rm.group(1))
+        b = open_buy(state, target_id)
+        if not b:
+            say(chat_id, "Не к чему прицепить цену — сначала кинь вещь.")
+            return
+        b["price"] = float(pm.group(1).replace(",", "."))
+        say(chat_id, f"💶 Цена записана:\n#{b['id']} " + fmt(b)
+            + f"\n\nЗа {now.strftime('%m.%Y')}: {money(month_total(state, now.strftime('%Y-%m')))}")
+        return
+
+    src = forward_src(m)
+    link = (URL_RE.search(text).group(0) if URL_RE.search(text) else None)
+
+    # Пересылка, фото или ссылка — это ОДНА вещь, а не строки.
+    if src or photo_id or (link and len(text.splitlines()) > 1):
+        price = None
+        am = ANY_PRICE_RE.search(text)
+        if am:
+            price = float(am.group(1).replace(",", "."))
+        name = short_name(text) if text else "фото"
+        cm = CODE_RE.search(text)
+        b = add_buy(state, text or "фото", photo_id=photo_id, link=link,
+                    src=src, name_override=name)
+        if b is None:
+            return
+        b["price"] = price
+        if cm:
+            b["code"] = cm.group(1).upper()
+        head = "📥 Переслано" if src else ("📷 Фото" if photo_id and not text else "🔗 Ссылка")
+        if price is None:
+            say(chat_id, f"{head}, записал без цены:\n#{b['id']} " + fmt(b)
+                + "\n\nНапиши следующим сообщением, за сколько купил — просто число.")
+        else:
+            say(chat_id, f"{head}, записал:\n#{b['id']} " + fmt(b)
+                + f"\n\nЗа {now.strftime('%m.%Y')}: {money(month_total(state, now.strftime('%Y-%m')))}")
+        return
+
     if not text:
-        if photo_id:
-            say(chat_id, "Фото без подписи — не знаю, что это. Подпиши: вещь и цену.")
         return
 
     added = []
     for line in text.splitlines():
         if not line.strip():
             continue
-        b = add_buy(state, line, photo_id)
+        b = add_buy(state, line)
         if b:
             added.append(b)
 
@@ -181,7 +278,6 @@ def handle(state, upd):
         say(chat_id, "Не разобрал. Напиши: вещь и цену, например <code>барбур куртка 25</code>")
         return
 
-    now = datetime.now(TZ)
     s = sum(b["price"] or 0 for b in added)
     lines = [f"✅ Записал {len(added)}:" if len(added) > 1 else "✅ Записал:"]
     lines += [f"#{b['id']} " + fmt(b) for b in added]
@@ -189,18 +285,19 @@ def handle(state, upd):
         lines.append(f"\nЗа раз: {money(s)}")
     lines.append(f"За {now.strftime('%m.%Y')}: {money(month_total(state, now.strftime('%Y-%m')))}")
     if any(b["price"] is None for b in added):
-        lines.append("\n⚠️ У части нет цены — допиши /удали и кинь заново с ценой.")
+        lines.append("\nУ части нет цены — пришли её числом следующим сообщением.")
     say(chat_id, "\n".join(lines))
 
 
 def write_csv(state):
     with open(CSV_FILE, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["id", "дата", "вещь", "цена_eur", "код", "исходник"])
+        w.writerow(["id", "дата", "вещь", "цена_eur", "код", "откуда", "ссылка", "исходник"])
         for b in state["buys"]:
             w.writerow([b["id"], b["date"], b["name"],
                         ("" if b["price"] is None else f"{b['price']:.2f}"),
-                        b["code"] or "", b["raw"]])
+                        b["code"] or "", b.get("src") or "", b.get("link") or "",
+                        b["raw"]])
 
 
 def main():
