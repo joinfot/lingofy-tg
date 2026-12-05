@@ -1,5 +1,5 @@
 {
- "offset": 848821613,
+ "offset": 848821620,
  "buys": [
   {
    "id": 1,
@@ -164,6 +164,31 @@
     "AgACAgIAAxkBAAIC22sUfraPjezU7HAZd2iEkPbhU7N1AAIjIGsbZbqBSDmQR2QDBzQWAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIC3GsUfrbzyu7p5FMG25_P4oXhgxl6AAIkIGsbZbqBSP5Cq4357P42AQADAgADeQADPQQ"
    ]
+  },
+  {
+   "id": 8,
+   "uid": "848821613",
+   "ts": "2026-12-05T22:17:38+01:00",
+   "date": "2026-12-05",
+   "name": "Lowa GTX",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIC4GsUf3IWNGs984DWo0tcaxRxJBhjAAJwJGsbr-qBSOBnOkBYvCdBAQADAgADeQADPQQ",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "Lowa GTX\n\nРозмір: 40 (25.5 CM)\nСтан: Ідеальний\n\nСтарт: 400 грн\nКрок: 100+ грн\n\nДоставка: повна оплата — Нова пошта; наложка — немає\n\nПродавець — @Dennn_9 ☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14372043665042258",
+   "photos": [
+    "AgACAgIAAxkBAAIC4GsUf3IWNGs984DWo0tcaxRxJBhjAAJwJGsbr-qBSOBnOkBYvCdBAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC4WsUf3KshNFxE80w7DQjG1oHNfgPAAJxJGsbr-qBSG--pfM6xcitAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC4msUf3Jjm5rmTggbwKsYHNqf7fu4AAJyJGsbr-qBSPn2JdWsXlTFAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC42sUf3JuAaSplaBinh6q18A7ch7kAAJzJGsbr-qBSHggRSCvNQbdAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC5GsUf3JEPPHVfSVC7IQ8mLPOcDGsAAJ0JGsbr-qBSDCTnSuFuBeWAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC5WsUf3JRGlKh7sOUqh0IYIFG6oKOAAJ1JGsbr-qBSAZCYJ-SE56eAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC5msUf3KXDzUDPl4JjcjPhkdc39yaAAJ2JGsbr-qBSJy871W0WbiSAQADAgADeQADPQQ"
+   ]
   }
  ],
  "fx": {
@@ -171,6 +196,7 @@
   "rate": 49.4903
  },
  "src_cur": {
-  "LUXURY 💍 AUCTION": "UAH"
+  "LUXURY 💍 AUCTION": "UAH",
+  "SNEAKERS 👟 AUCTION": "UAH"
  }
 }
