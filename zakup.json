@@ -1,5 +1,5 @@
 {
- "offset": 848821646,
+ "offset": 848821651,
  "buys": [
   {
    "id": 1,
@@ -264,6 +264,29 @@
     "AgACAgIAAxkBAAIDBGsUgXRC04iKGCQnKQgaNJr9uPKiAAIHK2sbHFRgSF8JTjBoZluvAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIDBWsUgXSreW1gIM_zWCgUJQ1KF_P8AAIIK2sbHFRgSEACFtugKXOIAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIDBmsUgXRHXJOJiAmIJzq6Q0k6qctNAAIJK2sbHFRgSGrs7v97CrEjAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 12,
+   "uid": "848821646",
+   "ts": "2026-12-05T22:30:26+01:00",
+   "date": "2026-12-05",
+   "name": "Burbour",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDCmsUgnKyv-hEkAtOA30GYlczHNOGAAK8ImsbFPGQSFD0bbTBXcK_AQADAgADdwADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Burbour\n\nРозмір: 42\nСтан: 10/10\n\nСтарт: 100 грн\nКрок: 50,100 грн\n\nДоставка: повна оплата — Нова пошта; наложка — немає\n\nПродавець — @Lokomotlwe☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14372049814170946",
+   "photos": [
+    "AgACAgIAAxkBAAIDCmsUgnKyv-hEkAtOA30GYlczHNOGAAK8ImsbFPGQSFD0bbTBXcK_AQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDC2sUgnKCV3-sRQJ93gmGcF_lI1RFAAK_ImsbFPGQSKHrIXQhtF8QAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDDGsUgnLtVHAAAR7EHOkhKC4c9FngNwACwCJrGxTxkEjl8A9L32xeNAEAAwIAA3cAAz0E",
+    "AgACAgIAAxkBAAIDDWsUgnK84EMoGnS3kYKbfE5gTje_AALCImsbFPGQSEh4BRR6qDVkAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDDmsUgnKjBLAJxqHRvSaVJa4GuQdeAALDImsbFPGQSOhe0qDj3M8AAQEAAwIAA3cAAz0E"
    ]
   }
  ],
