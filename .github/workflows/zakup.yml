@@ -1,20 +1,21 @@
 name: zakup-bot
 on:
   schedule:
-    - cron: "*/5 * * * *"   # страховка: поднимает смену, если предыдущая упала
+    - cron: "*/5 * * * *"   # GitHub отрабатывает его редко — это только страховка
   push:
     branches: [main]
     paths: ["zakup.py", ".github/workflows/zakup.yml"]
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: zakup-bot
   cancel-in-progress: false   # новая смена ждёт конца текущей и стартует сразу за ней
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,7 +23,7 @@ jobs:
       - name: Listen to @styxzakup_bot (long polling)
         env:
           ZAKUP_BOT_TOKEN: ${{ secrets.ZAKUP_BOT_TOKEN }}
-          LOOP_SECONDS: "3000"
+          LOOP_SECONDS: "20100"
         run: python3 zakup.py
       - name: Save zakup.json / zakup.csv
         if: always()
@@ -34,3 +35,9 @@ jobs:
             git commit -m "zakup"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
+      - name: Start next shift
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.ZAKUP_PAT || github.token }}
+        run: |
+          gh workflow run zakup.yml --ref main || echo "self-dispatch failed (нужен ZAKUP_PAT)"
