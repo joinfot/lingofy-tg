@@ -1,5 +1,5 @@
 {
- "offset": 848821621,
+ "offset": 848821628,
  "buys": [
   {
    "id": 1,
@@ -188,6 +188,31 @@
     "AgACAgIAAxkBAAIC5GsUf3JEPPHVfSVC7IQ8mLPOcDGsAAJ0JGsbr-qBSDCTnSuFuBeWAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIC5WsUf3JRGlKh7sOUqh0IYIFG6oKOAAJ1JGsbr-qBSAZCYJ-SE56eAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIC5msUf3KXDzUDPl4JjcjPhkdc39yaAAJ2JGsbr-qBSJy871W0WbiSAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 9,
+   "uid": "848821621",
+   "ts": "2026-12-05T22:17:57+01:00",
+   "date": "2026-12-05",
+   "name": "Asics Onitsuka",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIC6msUf4ViW-HGTkduspixvKf3z_RaAAJgKmsb6r6RSGy1hmtQrmelAQADAgADeQADPQQ",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "Asics Onitsuka\n\nРозмір: 40.5\nСтан: хороший, освіжити\n\nСтарт: 500\nКрок: 100\n\nДоставка: повна оплата на рахунок ФОП\n\nПродавець — @Sashka_Tra999✅\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14372043816556050",
+   "photos": [
+    "AgACAgIAAxkBAAIC6msUf4ViW-HGTkduspixvKf3z_RaAAJgKmsb6r6RSGy1hmtQrmelAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC62sUf4WaHTdisfi8NGOykrNpC0roAAJhKmsb6r6RSM1sGhNWqifwAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC7GsUf4U-SKR6kTcB0Ya4AlcHZ35qAAJiKmsb6r6RSNlQSym6LKFRAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC7WsUf4UaKfSFdX36M9OwksHgXdQVAAJjKmsb6r6RSFtDfPTywlxlAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC7msUf4WBtl69jYM0zamUDJkw14xdAAJkKmsb6r6RSFlulbRieEEsAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC72sUf4VmD9-M3rKwmkuNr_OTD3B3AAJlKmsb6r6RSNyPKJxaPipUAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIC8GsUf4V-ROxi7ja2bAI3i_JfL2qQAAJmKmsb6r6RSIpC2jKUQzWLAQADAgADeQADPQQ"
    ]
   }
  ],
