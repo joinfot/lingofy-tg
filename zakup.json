@@ -1,5 +1,5 @@
 {
- "offset": 848821612,
+ "offset": 848821613,
  "buys": [
   {
    "id": 1,
@@ -143,14 +143,14 @@
    "ts": "2026-12-05T22:16:12+01:00",
    "date": "2026-12-05",
    "name": "Vivienne Westwood Zip Hoodie",
-   "price": null,
+   "price": 1300.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAIC02sUfrYwxYcQXYgeUDCg5ikBdWkkAAIbIGsbZbqBSGuKuIByCCh1AQADAgADeQADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
    "raw": "Vivienne Westwood Zip Hoodie\n\nРозмір: L\nСтан: плями від білизни на рукавах. Під покраску чи кастом. Інших нюансів немає.\nШирина 60\nДовжина 70\nПлечі 49\nРукав 69\n\nСтарт: 300 грн\nКрок: 50+ грн\n\nПовна Оплата - Нова Пошта, Укрпошта. Шо\n\nПродавець - @artmuzaa ✅\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 26.27,
    "mgid": "14372042163409066",
    "photos": [
     "AgACAgIAAxkBAAIC02sUfrYwxYcQXYgeUDCg5ikBdWkkAAIbIGsbZbqBSGuKuIByCCh1AQADAgADeQADPQQ",
@@ -167,8 +167,8 @@
   }
  ],
  "fx": {
-  "t": 1796418115.2545094,
-  "rate": 49.249
+  "t": 1796505383.0291462,
+  "rate": 49.4903
  },
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH"
