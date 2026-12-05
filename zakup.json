@@ -1,5 +1,5 @@
 {
- "offset": 848821640,
+ "offset": 848821645,
  "buys": [
   {
    "id": 1,
@@ -242,6 +242,29 @@
     "AgACAgIAAxkBAAIC_GsUf9sZXWZGJhBEWdjhwJah-m7HAAIdImsbfECISEj2Ab1FXs-lAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIC_WsUf9stz5HIzdVIRuQbt23BcBCPAAIgImsbfECISLfThsZh2A9mAQADAgADeQADPQQ"
    ]
+  },
+  {
+   "id": 11,
+   "uid": "848821640",
+   "ts": "2026-12-05T22:26:12+01:00",
+   "date": "2026-12-05",
+   "name": "технологічна Mammut dry tech мембранна лижна Куртка outdoor ski Jacket",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDAmsUgXRhZa0PN2InfRkI5xXVBziVAAIFK2sbHFRgSLdlKhx5puZEAQADAgADeQADPQQ",
+   "link": null,
+   "src": "OUTDOOR 🏔️ AUCTION",
+   "raw": "технологічна Mammut dry tech мембранна лижна Куртка outdoor ski Jacket\n\nРозмір: S ( 160/88 ) ( в особисті за замірами )\nСтан: як на фото ( детальніше в коментарях )\n\nСтарт: 400 грн\nКрок: 50/100 грн\n\nДоставка: повна оплата - Укрпошта/Нова Пошта; OLX доставка / наложка - немає \n\nПродавець - @notamericaniets✅\n\nКінець аукціону через 24 години після останньої ставки, але не раніше ніж 72 годин від початку аукціону!\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14372047780970930",
+   "photos": [
+    "AgACAgIAAxkBAAIDAmsUgXRhZa0PN2InfRkI5xXVBziVAAIFK2sbHFRgSLdlKhx5puZEAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDA2sUgXQdOZW7xICGXuuG5dMYwoHXAAIGK2sbHFRgSL6abFWGiiyAAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDBGsUgXRC04iKGCQnKQgaNJr9uPKiAAIHK2sbHFRgSF8JTjBoZluvAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDBWsUgXSreW1gIM_zWCgUJQ1KF_P8AAIIK2sbHFRgSEACFtugKXOIAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDBmsUgXRHXJOJiAmIJzq6Q0k6qctNAAIJK2sbHFRgSGrs7v97CrEjAQADAgADeQADPQQ"
+   ]
   }
  ],
  "fx": {
@@ -250,6 +273,7 @@
  },
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH",
-  "SNEAKERS 👟 AUCTION": "UAH"
+  "SNEAKERS 👟 AUCTION": "UAH",
+  "OUTDOOR 🏔️ AUCTION": "UAH"
  }
 }
