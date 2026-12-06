@@ -1,5 +1,5 @@
 {
- "offset": 848821652,
+ "offset": 848821657,
  "buys": [
   {
    "id": 1,
@@ -287,6 +287,29 @@
     "AgACAgIAAxkBAAIDDGsUgnLtVHAAAR7EHOkhKC4c9FngNwACwCJrGxTxkEjl8A9L32xeNAEAAwIAA3cAAz0E",
     "AgACAgIAAxkBAAIDDWsUgnK84EMoGnS3kYKbfE5gTje_AALCImsbFPGQSEh4BRR6qDVkAQADAgADdwADPQQ",
     "AgACAgIAAxkBAAIDDmsUgnKjBLAJxqHRvSaVJa4GuQdeAALDImsbFPGQSOhe0qDj3M8AAQEAAwIAA3cAAz0E"
+   ]
+  },
+  {
+   "id": 13,
+   "uid": "848821652",
+   "ts": "2026-12-06T19:52:26+01:00",
+   "date": "2026-12-06",
+   "name": "Zegna , Suitsupply Tie",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDEmsVrurEe_fcFh7Yn5I09XN2BM4YAAJHIWsbXKKQSHWFBfviDBzSAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Zegna , Suitsupply Tie\n\nРозмір:  \nСтан: ідеальний стан\n\nСтарт: 200 грн\nКрок: 50 100+ грн\n\nДоставка: \nПовна оплата — Нова пошта\n\nПродавець — @kupukupu5☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14372665174086026",
+   "photos": [
+    "AgACAgIAAxkBAAIDEmsVrurEe_fcFh7Yn5I09XN2BM4YAAJHIWsbXKKQSHWFBfviDBzSAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDE2sVrup0Y0TQspOg6dc-glfbTKdTAAJIIWsbXKKQSDKBpxmJCauwAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDFGsVrupex2gXrQNgMDTKj_kTKFlnAAJJIWsbXKKQSP4EbbnNw1VLAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDFWsVruoMV9kyeA_XB28oU9FautqcAAJKIWsbXKKQSOUWbkosp-PHAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDFmsVrup_HxL3NNEzYqqqNasr06hGAAJLIWsbXKKQSDdcgmdRcQ2zAQADAgADeQADPQQ"
    ]
   }
  ],
