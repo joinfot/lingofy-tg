@@ -1,5 +1,5 @@
 {
- "offset": 848821657,
+ "offset": 848821658,
  "buys": [
   {
    "id": 1,
@@ -295,14 +295,14 @@
    "ts": "2026-12-06T19:52:26+01:00",
    "date": "2026-12-06",
    "name": "Zegna , Suitsupply Tie",
-   "price": null,
+   "price": 250.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAIDEmsVrurEe_fcFh7Yn5I09XN2BM4YAAJHIWsbXKKQSHWFBfviDBzSAQADAgADeQADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
    "raw": "Zegna , Suitsupply Tie\n\nРозмір:  \nСтан: ідеальний стан\n\nСтарт: 200 грн\nКрок: 50 100+ грн\n\nДоставка: \nПовна оплата — Нова пошта\n\nПродавець — @kupukupu5☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 5.05,
    "mgid": "14372665174086026",
    "photos": [
     "AgACAgIAAxkBAAIDEmsVrurEe_fcFh7Yn5I09XN2BM4YAAJHIWsbXKKQSHWFBfviDBzSAQADAgADeQADPQQ",
@@ -314,7 +314,7 @@
   }
  ],
  "fx": {
-  "t": 1796505383.0291462,
+  "t": 1796583151.523617,
   "rate": 49.4903
  },
  "src_cur": {
