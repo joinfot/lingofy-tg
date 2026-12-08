@@ -1,5 +1,5 @@
 {
- "offset": 848821666,
+ "offset": 848821674,
  "buys": [
   {
    "id": 1,
@@ -335,6 +335,32 @@
     "AgACAgIAAxkBAAIDHmsVr1sUuu4WkrST2GFEM3AGtzYIAAIhKWsbpmGYSJL1T6o-1lMuAQADAgADdwADPQQ",
     "AgACAgIAAxkBAAIDH2sVr1sAAZXjGXhXgiF6ENXp-Nma3AACIilrG6ZhmEiz0muNI7EhggEAAwIAA3cAAz0E",
     "AgACAgIAAxkBAAIDIGsVr1vBhpL_b5aPV1yCpfcEB07BAAIjKWsbpmGYSOYvHGyevw9nAQADAgADdwADPQQ"
+   ]
+  },
+  {
+   "id": 15,
+   "uid": "848821666",
+   "ts": "2026-12-08T02:18:06+01:00",
+   "date": "2026-12-08",
+   "name": "La Sportiva Women’S",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDJGsXWs3SLXjlEAph7DJka3bo7tZoAAJYKmsb6r6RSEMEAnR4dXt7AQADAgADeQADPQQ",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "La Sportiva Women’S\n\nРозмір: 37\nСтан: хороший, помити підошву\n\nСтарт: 500\nКрок: 100\n\nДоставка: повна оплата на рахунок ФОП\n\nПродавець — @Sashka_Tra999✅\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14373541486757450",
+   "photos": [
+    "AgACAgIAAxkBAAIDJGsXWs3SLXjlEAph7DJka3bo7tZoAAJYKmsb6r6RSEMEAnR4dXt7AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDJWsXWs1jcbsBoJkjp7Bo_ffzSOVgAAJZKmsb6r6RSPXeiz3NXMw-AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDJmsXWs15eOYEcYTaUxKiE-BAffAgAAJaKmsb6r6RSC_JHS28PKlVAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDJ2sXWs1jX5eFXgU8_KRLVeDvFrKSAAJbKmsb6r6RSI3HpR_mT6djAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDKGsXWs3OwVECWRikiIHYscG1MaCEAAJcKmsb6r6RSGI-NUqrAAHn-gEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIDKWsXWs33sA1wPHxMzzX3uclwnyC5AAJdKmsb6r6RSNWEKY7aAaluAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDKmsXWs3U2JPOLTXhV2pdM8FSRdK9AAJeKmsb6r6RSHeH5LoaR-WOAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDK2sXWs38D2O9g-bDv7z7P9ttYKaNAAJfKmsb6r6RSIfIppr9gwtBAQADAgADeQADPQQ"
    ]
   }
  ],
