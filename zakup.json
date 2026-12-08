@@ -1,5 +1,5 @@
 {
- "offset": 848821686,
+ "offset": 848821696,
  "buys": [
   {
    "id": 1,
@@ -390,6 +390,34 @@
     "AgACAgIAAxkBAAIDN2sXWuUWPYOSqhHoTdcl7aVJrTFFAAJUKmsb6r6RSPuAioiy0uH6AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIDOGsXWuVRCRMOJSCMxenBK0F4V6j_AAJVKmsb6r6RSDCD9-qHahzwAQADAgADeQADPQQ"
    ]
+  },
+  {
+   "id": 17,
+   "uid": "848821686",
+   "ts": "2026-12-08T02:19:44+01:00",
+   "date": "2026-12-08",
+   "name": "Футбольні Речі Х4",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDPGsXWzC1bVE-pvVEmXzymYceCnl6AAIQKmsb6r6RSH5ctKWwYLVSAQADAgADeQADPQQ",
+   "link": null,
+   "src": "JERSEY ⚽️ AUCTION",
+   "raw": "Футбольні Речі Х4\nФутбольні футболки\n\nРозмір: S/M/L\nСтан: хороший, на фото\n\nСтарт: 600\nКрок: 100\n\nДоставка: повна оплата на рахунок ФОП\n\nПродавець — @Sashka_Tra999✅\n\nКінець аукціону через 24 години після останньої ставкии після початку, але не раніше ніж через 72 години після початку аукціону.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14373542274972578",
+   "photos": [
+    "AgACAgIAAxkBAAIDPGsXWzC1bVE-pvVEmXzymYceCnl6AAIQKmsb6r6RSH5ctKWwYLVSAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDPWsXWzA7EcKzS8U18IXJQ4fEZpCzAAIRKmsb6r6RSMhFVVuKRvvcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDPmsXWzDu8fL5kdmwB7oYsQ4QD6uwAAISKmsb6r6RSLVUMmOhxzjzAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDP2sXWzCZMoy4sWmfycczWiMmXFWeAAITKmsb6r6RSAf9vPXFasd9AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDQGsXWzDnLy33ZIv74KL0E5CcWDWlAAIUKmsb6r6RSEPq2liRveShAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDQWsXWzA1v4kj5KSdoAi5LBV92luJAAIVKmsb6r6RSPLoCa_PbIYjAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDQmsXWzDZpT1BLcFJQJ7gJxKbTLk0AAIWKmsb6r6RSMZJbTwjhDK1AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDQ2sXWzDSt6DrM01HXTUlRKqJus31AAIXKmsb6r6RSKHaZH5I-KG3AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDRGsXWzDv4aXNuEc26PWnpd2NhmDmAAIYKmsb6r6RSNm7GduxzH_FAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDRWsXWzBt9rZKrJmVEi5oNOhqD6RCAAIZKmsb6r6RSIoYN957JHStAQADAgADeQADPQQ"
+   ]
   }
  ],
  "fx": {
@@ -399,6 +427,7 @@
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH",
   "SNEAKERS 👟 AUCTION": "UAH",
-  "OUTDOOR 🏔️ AUCTION": "UAH"
+  "OUTDOOR 🏔️ AUCTION": "UAH",
+  "JERSEY ⚽️ AUCTION": "UAH"
  }
 }
