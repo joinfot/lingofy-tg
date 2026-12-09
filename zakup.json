@@ -1,5 +1,5 @@
 {
- "offset": 848821754,
+ "offset": 848821759,
  "buys": [
   {
    "id": 1,
@@ -576,6 +576,29 @@
     "AgACAgIAAxkBAAIDiGsYoX4kiDoBxaqbjI7uCQbVNtreAAI_JWsbG8iBSHbqrvTvinb9AQADAgADdwADPQQ",
     "AgACAgIAAxkBAAIDiWsYoX6sj_r2lAXk7poXu6LTWs2dAAJAJWsbG8iBSDV3A5538PBvAQADAgADdwADPQQ",
     "AgACAgIAAxkBAAIDimsYoX5mJuzLGpD_KqubfkeAfIiGAAJBJWsbG8iBSAlj0iQZ9jFsAQADAgADdwADPQQ"
+   ]
+  },
+  {
+   "id": 24,
+   "uid": "848821754",
+   "ts": "2026-12-09T01:40:30+01:00",
+   "date": "2026-12-09",
+   "name": "Barbour",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDjmsYo36iJ0NIpZNZQuglBir7MiEiAALfJGsbvFCxSPlflN4quodqAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Barbour\n\nРозмір: XL\nСтан: комір мінімально вигорів, так все гуд\n\nСтарт: 200 грн\nКрок: 50+ грн\n\nДоставка: повна оплата — Укрпошта / Нова пошта; OLX Доставка — немає; наложка — немає\n\nПродавець — @bono1one ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше 48 годин з початку.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14374214640820962",
+   "photos": [
+    "AgACAgIAAxkBAAIDjmsYo36iJ0NIpZNZQuglBir7MiEiAALfJGsbvFCxSPlflN4quodqAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDj2sYo35Uhb9I95xg8RfYshl-xQkVAALgJGsbvFCxSG6rXyHSAAEWfgEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIDkGsYo35q0ImCSuuSdYoJX7tNnMQpAALhJGsbvFCxSK8ThnjEHBjiAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDkWsYo37d_0VLiFWxdvqLsw_-bF3FAALiJGsbvFCxSBgdbu7prLW1AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIDkmsYo36x11fK6prdlY6sVrnOgHOAAALjJGsbvFCxSIS2LFXSXNOZAQADAgADeQADPQQ"
    ]
   }
  ],
