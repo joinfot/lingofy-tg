@@ -1,5 +1,5 @@
 {
- "offset": 848821744,
+ "offset": 848821745,
  "buys": [
   {
    "id": 1,
@@ -530,14 +530,14 @@
    "ts": "2026-12-09T01:31:38+01:00",
    "date": "2026-12-09",
    "name": "2009 Jimmy Choo HM Велика Шкіряна Авантгардна Сумка (Скрін За 2009 Рік",
-   "price": null,
+   "price": 1400.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAIDdmsYoWqYEZsbkQn3y1SwtaRmb7N9AAIuIWsbdd4wSprSDFbwx8w_AQADAgADdwADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
    "raw": "2009 Jimmy Choo HM Велика Шкіряна Авантгардна Сумка (Скрін За 2009 Рік З Релізу)\n\nРозмір: 38х35х18\nСтан: 8.5/10\nДодатково: доп фото в коментарях\n\nСтарт: 400 грн\nКрок: 50/75/100 грн\n\nДоставка: повна оплата — Нова пошта, OLX / накладений платіж за домовленістю\n\nПродавець — @vadym_hnm☑️\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 28.29,
    "mgid": "14374210388884570",
    "photos": [
     "AgACAgIAAxkBAAIDdmsYoWqYEZsbkQn3y1SwtaRmb7N9AAIuIWsbdd4wSprSDFbwx8w_AQADAgADdwADPQQ",
@@ -554,8 +554,8 @@
   }
  ],
  "fx": {
-  "t": 1796692689.2772326,
-  "rate": 49.249
+  "t": 1796776302.8238418,
+  "rate": 49.4903
  },
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH",
