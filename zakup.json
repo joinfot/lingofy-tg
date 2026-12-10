@@ -1,5 +1,5 @@
 {
- "offset": 848821760,
+ "offset": 848821765,
  "buys": [
   {
    "id": 1,
@@ -599,6 +599,29 @@
     "AgACAgIAAxkBAAIDkGsYo35q0ImCSuuSdYoJX7tNnMQpAALhJGsbvFCxSK8ThnjEHBjiAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIDkWsYo37d_0VLiFWxdvqLsw_-bF3FAALiJGsbvFCxSBgdbu7prLW1AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIDkmsYo36x11fK6prdlY6sVrnOgHOAAALjJGsbvFCxSIS2LFXSXNOZAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 25,
+   "uid": "848821760",
+   "ts": "2026-12-10T01:36:36+01:00",
+   "date": "2026-12-10",
+   "name": "Burberrys Піджак",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIDlmsZ9BSwZy3U2bWWXR0G33OFynsPAAJ8KGsbY2-ISBnBfnikbgq6AQADAgADdwADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Burberrys Піджак\n\nРозмір: 52\nСтан: 4/5\n\nСтарт: 100 грн\nКрок: 25/50/100 грн\n\nДоставка: повна оплата — Нова пошта; наложки немає\n\nПродавець — @Ssteizyy✅\n@Ssteizy - ВТРАЧЕНО ДОСТУП\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14374903968989298",
+   "photos": [
+    "AgACAgIAAxkBAAIDlmsZ9BSwZy3U2bWWXR0G33OFynsPAAJ8KGsbY2-ISBnBfnikbgq6AQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDl2sZ9BRjFBiyojImhsYj9L5ogDSNAAJ9KGsbY2-ISEENmWkDPfRuAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDmGsZ9BRInFaPz6nuyv_xO2nXA3RcAAJ-KGsbY2-ISG3VVbLhHLuRAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDmWsZ9BS4XStjk37FJNOsYc4CIlv0AAJ_KGsbY2-ISEB5zncrmqUNAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIDmmsZ9BQ29nrg9a_GzK4SJ6j8LYgSAAKAKGsbY2-ISLyUKTt0O44cAQADAgADdwADPQQ"
    ]
   }
  ],
