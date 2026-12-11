@@ -1,5 +1,5 @@
 {
- "offset": 848821834,
+ "offset": 848821835,
  "buys": [
   {
    "id": 1,
@@ -823,6 +823,21 @@
     "AgACAgIAAxkBAAID7WsbO4FI7rcV125w-36E2qNrjLGZAALeLGsbGnKhSDk6HCAGLK4wAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAID7msbO4HYO78P5IArrGJp3rEHCrCdAALfLGsbGnKhSJ3Ko8r-LhXtAQADAgADeQADPQQ"
    ]
+  },
+  {
+   "id": 34,
+   "uid": "848821834",
+   "ts": "2026-12-11T23:51:14+01:00",
+   "date": "2026-12-11",
+   "name": "3 Пари Трекинг Обуви",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAID8mscfmI13fkLlpCqvoVGgfdl2PtuAAKGJWsb8sGhSFknbxNFwmxjAQADAgADeQADPQQ",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "3 Пари Трекинг Обуви\n\nРозмір: 38-41\nСтан: хороший\n(Відео огляд)\n\nСтарт: грн 600\nКрок: грн 25-50 ++\n\nДоставка: повна оплата, Нова пошта\n\nПродавець — @Brutalitty ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше ніж 48 годин від старту\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null
   }
  ],
  "fx": {
