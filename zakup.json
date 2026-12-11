@@ -1,5 +1,5 @@
 {
- "offset": 848821835,
+ "offset": 848821836,
  "buys": [
   {
    "id": 1,
@@ -830,19 +830,19 @@
    "ts": "2026-12-11T23:51:14+01:00",
    "date": "2026-12-11",
    "name": "3 Пари Трекинг Обуви",
-   "price": null,
+   "price": 1700.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAID8mscfmI13fkLlpCqvoVGgfdl2PtuAAKGJWsb8sGhSFknbxNFwmxjAQADAgADeQADPQQ",
    "link": null,
    "src": "SNEAKERS 👟 AUCTION",
    "raw": "3 Пари Трекинг Обуви\n\nРозмір: 38-41\nСтан: хороший\n(Відео огляд)\n\nСтарт: грн 600\nКрок: грн 25-50 ++\n\nДоставка: повна оплата, Нова пошта\n\nПродавець — @Brutalitty ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше ніж 48 годин від старту\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null
+   "eur": 34.38
   }
  ],
  "fx": {
-  "t": 1796946481.1498523,
-  "rate": 49.4805
+  "t": 1797029478.924888,
+  "rate": 49.4511
  },
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH",
