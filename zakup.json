@@ -1,5 +1,5 @@
 {
- "offset": 848821836,
+ "offset": 848821842,
  "buys": [
   {
    "id": 1,
@@ -838,6 +838,30 @@
    "src": "SNEAKERS 👟 AUCTION",
    "raw": "3 Пари Трекинг Обуви\n\nРозмір: 38-41\nСтан: хороший\n(Відео огляд)\n\nСтарт: грн 600\nКрок: грн 25-50 ++\n\nДоставка: повна оплата, Нова пошта\n\nПродавець — @Brutalitty ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше ніж 48 годин від старту\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
    "eur": 34.38
+  },
+  {
+   "id": 35,
+   "uid": "848821836",
+   "ts": "2026-12-11T23:51:34+01:00",
+   "date": "2026-12-11",
+   "name": "пак футболу Х6",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAID9mscfnaPqn2_dqCWKIM0Tl1iNdofAAKgJWsbi2WASBSVX4PO5NxiAQADAgADeQADPQQ",
+   "link": null,
+   "src": "JERSEY ⚽️ AUCTION",
+   "raw": "пак футболу Х6\n\nРозмір: на фото\nСтан: різний \n \nСтарт:100\nКрок:50,100+грн\n\nДоставка: повна оплата - Укрпошта/Нова Пошта; мінімальна оплата- Нова Пошта\n\nПродавець - @Bodiabsrt\n\nКінець аукціону через 24 години після останньої ставки, але не раніше ніж через 72 години після початку аукціону.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14376235954412594",
+   "photos": [
+    "AgACAgIAAxkBAAID9mscfnaPqn2_dqCWKIM0Tl1iNdofAAKgJWsbi2WASBSVX4PO5NxiAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAID92scfnaBp_mRInX46uAXnx2KQL4fAAKhJWsbi2WASPLzRlZT-gGRAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAID-GscfnbTylhw_Dtw_FibEH0Ya842AAKiJWsbi2WASAvtJ-pDzeUeAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAID-WscfnZ5tXMo4F5r9WmRiWKhPlObAAKjJWsbi2WASD9xd2c7MuOUAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAID-mscfnZ4T7SG2HsjzP0iAS4mr6EOAAKkJWsbi2WASAqXrN_as8f5AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAID-2scfnavTqLTpj6fBtcZ4EaCwGbUAAKlJWsbi2WASI8nfnmH7pbcAQADAgADeQADPQQ"
+   ]
   }
  ],
  "fx": {
