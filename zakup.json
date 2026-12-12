@@ -1,5 +1,5 @@
 {
- "offset": 848821852,
+ "offset": 848821862,
  "buys": [
   {
    "id": 1,
@@ -887,6 +887,34 @@
     "AgACAgIAAxkBAAIEBGsd2srBnRvZNHaDCx3OifHIVJAVAAJXKGsbvkG5SLzx78Fe2mkyAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEBWsd2srNOxvRL0jnEPBOE5EkFGPQAAJYKGsbvkG5SKig2FOYLnX4AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEBmsd2sqV9XYyZl8bgcVZiORtrCm4AAJZKGsbvkG5SFUxPOzZGwPUAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 37,
+   "uid": "848821852",
+   "ts": "2026-12-13T00:38:15+01:00",
+   "date": "2026-12-13",
+   "name": "Сумка Mulberry",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIECmsd2uY4qyc_2AU8w-koDS0VZRRDAAKrKWsbM0LASJag8ZJkXkEEAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Сумка Mulberry\n\nРозмір: 40*13*23 (Д*Ш*В)\nСтан: на фото\n\nСтарт: 700 грн\nКрок: 50,100\n\nДоставка: Повна оплата — укрпошта, Нова пошта.\n\nПродавець — @mentor_86☑️\nКінець по проходженню 24 годин після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14376949559216978",
+   "photos": [
+    "AgACAgIAAxkBAAIECmsd2uY4qyc_2AU8w-koDS0VZRRDAAKrKWsbM0LASJag8ZJkXkEEAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEC2sd2ubt9r-ldnGUA8XZmIN8ItTiAAKsKWsbM0LASFRFLSogKEmDAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEDGsd2ubkt8DnExtP7Il0eiOybW2wAAKtKWsbM0LASIihVDWIbB7RAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEDWsd2ubFUQ_slv95Ht_suCuooM4sAAKuKWsbM0LASPJ7dY9bVY9nAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEDmsd2uY5IzO1da8hXtuCmYGxlQyzAAKyKWsbM0LASALBmXjwpi-NAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIED2sd2uZ9jfactoNqDS6r-rtTwnyDAAKzKWsbM0LASD31WLJ6MDK4AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEEGsd2uaGi17BZ74e2gABSzFJUTH3_wACtSlrGzNCwEg5xHyLPuyr9QEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEEWsd2uZSas2lMnz8m-8j-2F08tG3AAK5KWsbM0LASJz8DAVWCujdAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEEmsd2uZ_e6oKSg1iUDPSF3UaqKxDAAK7KWsbM0LASNTLT_dcCFhqAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEE2sd2uZz1fM2qNQYbe7gb8spBQy9AAK8KWsbM0LASCSxYWpt7lp8AQADAgADeQADPQQ"
    ]
   }
  ],
