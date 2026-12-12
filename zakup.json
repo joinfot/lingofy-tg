@@ -1,5 +1,5 @@
 {
- "offset": 848821851,
+ "offset": 848821852,
  "buys": [
   {
    "id": 1,
@@ -869,14 +869,14 @@
    "ts": "2026-12-13T00:37:46+01:00",
    "date": "2026-12-13",
    "name": "Moncler",
-   "price": null,
+   "price": 1000.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAID_2sd2spCl_TxFXISad5ObG8gee3SAAJSKGsbvkG5SPBD6pR3pfSxAQADAgADeQADPQQ",
    "link": null,
    "src": "SNEAKERS 👟 AUCTION",
    "raw": "Moncler\n\nРозмір: 37 (23-23,5 CM)\nСтан: 9/10 (незначні сліди використання, без суттєвих моментів)\n\nСтарт: 500\nКрок: 50, 100\n\nДоставка: повна оплата — Нова пошта / Укрпошта, OLX Доставка — Нова пошта\n\nПродавець — @miropoltava\n\nКінець аукціону через 24 години після останньої ставки\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 20.22,
    "mgid": "14376949332640370",
    "photos": [
     "AgACAgIAAxkBAAID_2sd2spCl_TxFXISad5ObG8gee3SAAJSKGsbvkG5SPBD6pR3pfSxAQADAgADeQADPQQ",
@@ -891,7 +891,7 @@
   }
  ],
  "fx": {
-  "t": 1797029478.924888,
+  "t": 1797118676.7615008,
   "rate": 49.4511
  },
  "src_cur": {
