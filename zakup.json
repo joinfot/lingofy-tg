@@ -1,5 +1,5 @@
 {
- "offset": 848821843,
+ "offset": 848821851,
  "buys": [
   {
    "id": 1,
@@ -861,6 +861,32 @@
     "AgACAgIAAxkBAAID-WscfnZ5tXMo4F5r9WmRiWKhPlObAAKjJWsbi2WASD9xd2c7MuOUAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAID-mscfnZ4T7SG2HsjzP0iAS4mr6EOAAKkJWsbi2WASAqXrN_as8f5AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAID-2scfnavTqLTpj6fBtcZ4EaCwGbUAAKlJWsbi2WASI8nfnmH7pbcAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 36,
+   "uid": "848821843",
+   "ts": "2026-12-13T00:37:46+01:00",
+   "date": "2026-12-13",
+   "name": "Moncler",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAID_2sd2spCl_TxFXISad5ObG8gee3SAAJSKGsbvkG5SPBD6pR3pfSxAQADAgADeQADPQQ",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "Moncler\n\nРозмір: 37 (23-23,5 CM)\nСтан: 9/10 (незначні сліди використання, без суттєвих моментів)\n\nСтарт: 500\nКрок: 50, 100\n\nДоставка: повна оплата — Нова пошта / Укрпошта, OLX Доставка — Нова пошта\n\nПродавець — @miropoltava\n\nКінець аукціону через 24 години після останньої ставки\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14376949332640370",
+   "photos": [
+    "AgACAgIAAxkBAAID_2sd2spCl_TxFXISad5ObG8gee3SAAJSKGsbvkG5SPBD6pR3pfSxAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEAAFrHdrKOQABy8s4t8GhqupDimwmufsAAlMoaxu-QblI4z2osyPAsHABAAMCAAN5AAM9BA",
+    "AgACAgIAAxkBAAIEAWsd2spLfqnfWYW00wABq5UVxYG8lQACVChrG75BuUhjvYbQAAEeYNMBAAMCAAN5AAM9BA",
+    "AgACAgIAAxkBAAIEAmsd2sq5La6p2RtQwCTrUegjwp2MAAJVKGsbvkG5SLNjgsXRY1EiAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEA2sd2srTVUmDZ7JYLYcNnEaB-mGiAAJWKGsbvkG5SH8picxinDiGAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEBGsd2srBnRvZNHaDCx3OifHIVJAVAAJXKGsbvkG5SLzx78Fe2mkyAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEBWsd2srNOxvRL0jnEPBOE5EkFGPQAAJYKGsbvkG5SKig2FOYLnX4AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEBmsd2sqV9XYyZl8bgcVZiORtrCm4AAJZKGsbvkG5SFUxPOzZGwPUAQADAgADeQADPQQ"
    ]
   }
  ],
