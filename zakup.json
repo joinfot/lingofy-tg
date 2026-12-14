@@ -1,5 +1,5 @@
 {
- "offset": 848821909,
+ "offset": 848821914,
  "buys": [
   {
    "id": 1,
@@ -1063,6 +1063,29 @@
     "AgACAgIAAxkBAAIES2sfNwmrNTaFDNjL_0_F95gteSpcAAKNJmsbXLrQSP10hmK_bN5-AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIETGsfNwkWceYQ5HHxgjqkXfmBKd6UAAKOJmsbXLrQSFmf4qi-9nnYAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIETWsfNwkNBHUHWq10ph5Sjl-Cw1ZfAAKPJmsbXLrQSHBDtfYuTgQAAQEAAwIAA3kAAz0E"
+   ]
+  },
+  {
+   "id": 44,
+   "uid": "848821909",
+   "ts": "2026-12-14T01:24:23+01:00",
+   "date": "2026-12-14",
+   "name": "Рубашка Vivienne Westwood",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEUWsfNzc3-OYVYLR5uM_Yrkl3zEJnAAJAJWsb687YSEta52KV2ZVgAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Рубашка Vivienne Westwood\n\nРозмір: 50\nСтан: на фото, прання \n\nСтарт:  200грн\nКрок:  50,100+\n\nДоставка - Нова пошта, Повна оплата \n\nПродавець - @bahdittoo✅\n\nКінець аукціону через 24 години після останньої ставки. \n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14377662909237402",
+   "photos": [
+    "AgACAgIAAxkBAAIEUWsfNzc3-OYVYLR5uM_Yrkl3zEJnAAJAJWsb687YSEta52KV2ZVgAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEUmsfNzeuVj0-t7oeK4xQ739TWXieAAJBJWsb687YSDcGAgNfROw6AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEU2sfNzehAj1IuYaReAaqGgvcTeacAAJCJWsb687YSKvOy6rTknq2AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEVGsfNzfkORKijPYOiqXVZM5sbVjDAAJDJWsb687YSBQ8uHdlnEuAAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEVWsfNzc8yZu7-PdX_o4c74NcjKuJAAJEJWsb687YSGSLOay899GqAQADAgADeQADPQQ"
    ]
   }
  ],
