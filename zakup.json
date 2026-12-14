@@ -1,5 +1,5 @@
 {
- "offset": 848821903,
+ "offset": 848821904,
  "buys": [
   {
    "id": 1,
@@ -1025,14 +1025,14 @@
    "ts": "2026-12-14T01:22:17+01:00",
    "date": "2026-12-14",
    "name": "Aquascutum тренч х2",
-   "price": null,
+   "price": 1800.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAIEQWsfNrltBcj-8-C98ifAMOz1RZupAALvJWsbieepSCk28OgqsU9yAQADAgADeQADPQQ",
    "link": null,
    "src": "LUXURY 💍 AUCTION",
    "raw": "Aquascutum тренч х2 \n\nРозмір:40\nСтан: 10/10\n\nСтарт:300\nКрок: 50+ГРН\n\nДоставка: повна оплата, передоплата /Нова/Укр Пошта/ накладний платіж\n\nПродавець - @aannsa11\n\nКінець аукціону через 24 години після останньої ставки. \n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 36.4,
    "mgid": "14377661901204442",
    "photos": [
     "AgACAgIAAxkBAAIEQWsfNrltBcj-8-C98ifAMOz1RZupAALvJWsbieepSCk28OgqsU9yAQADAgADeQADPQQ",
@@ -1045,7 +1045,7 @@
   }
  ],
  "fx": {
-  "t": 1797118676.7615008,
+  "t": 1797207743.7033575,
   "rate": 49.4511
  },
  "src_cur": {
