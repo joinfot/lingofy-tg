@@ -1,5 +1,5 @@
 {
- "offset": 848821948,
+ "offset": 848821958,
  "buys": [
   {
    "id": 1,
@@ -1187,6 +1187,34 @@
     "AgACAgIAAxkBAAIEfWsgeAqG1MGaq_ueQ8-g6WQZ7jHSAAKYJGsb86XZSNFxJvIaWE2fAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEfmsgeAovL060YsLpIp1JByk4ItJ1AAKZJGsb86XZSBJcrMmIE54WAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEf2sgeArAB4M7AnWL3pOykJyzfYNHAAKaJGsb86XZSPeRoqxEcu5-AQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 49,
+   "uid": "848821948",
+   "ts": "2026-12-15T00:13:34+01:00",
+   "date": "2026-12-15",
+   "name": "Взуття ON CLOUD",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEg2sgeB6_I7bCqSH3PpIgYpnEXCsDAAIIIWsbYAAB6UjDgy8cS6HVdwEAAwIAA3kAAz0E",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "Взуття ON CLOUD \n\nРозмір:39\nСтан:8/10, на фото\n\nСтарт:300\nКрок:50,100\n\nДоставка: Нова Пошта, повна оплата \n\nПродавець:@rubachok665✅\n\nКінець аукціону через 24 години після останньої ставки \n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14378320114619938",
+   "photos": [
+    "AgACAgIAAxkBAAIEg2sgeB6_I7bCqSH3PpIgYpnEXCsDAAIIIWsbYAAB6UjDgy8cS6HVdwEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEhGsgeB7I2YixffPpsbqz-LqWP1B0AAIJIWsbYAAB6Ug1Gxs5LK7tGgEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEhWsgeB5VWkrEeXKtWz7ux0uUE_wRAAIKIWsbYAAB6Uj49MtIH70lVwEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEhmsgeB5gjLG0JdB1IT5nN0jYhOQGAAILIWsbYAAB6UiCQyCnI4uX3QEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEh2sgeB6mCX5UdSRGlLoBCfOf7CDWAAIMIWsbYAAB6UjaTD9KK_YragEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEiGsgeB4QWQWb2TKZh0qYpfrVbSaRAAINIWsbYAAB6UgMG8g1KtSvrwEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEiWsgeB59tJtEXqmEJk0OJfeB6WakAAIOIWsbYAAB6Ugp5VAVKc_wZQEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEimsgeB7npgsRh-GTOFojVs4Ug1IKAAIPIWsbYAAB6UgNaf32D8XIFwEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEi2sgeB5Ov4Gq-_YJiEOyWxLeBD64AAIQIWsbYAAB6UhpYP8ewHVkNAEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEjGsgeB4zwTJJgkA-FgnmSwvXcrOWAAIRIWsbYAAB6Uik5SWYuLdBxwEAAwIAA3kAAz0E"
    ]
   }
  ],
