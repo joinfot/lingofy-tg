@@ -1,5 +1,5 @@
 {
- "offset": 848821915,
+ "offset": 848821921,
  "buys": [
   {
    "id": 1,
@@ -1086,6 +1086,30 @@
     "AgACAgIAAxkBAAIEU2sfNzehAj1IuYaReAaqGgvcTeacAAJCJWsb687YSKvOy6rTknq2AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEVGsfNzfkORKijPYOiqXVZM5sbVjDAAJDJWsb687YSBQ8uHdlnEuAAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEVWsfNzc8yZu7-PdX_o4c74NcjKuJAAJEJWsb687YSGSLOay899GqAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 45,
+   "uid": "848821915",
+   "ts": "2026-12-14T01:24:44+01:00",
+   "date": "2026-12-14",
+   "name": "Polo Ralph Lauren кепка",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEWmsfN0yZnOLawTE_le-_1-t6-go8AAKHKWsbuyPYSDnbYWaZaahRAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Polo Ralph Lauren кепка \n\nРозмір: універсальний \nСтан: ідеал\n\nСтарт: 200 грн\nКрок: 50, 100+ грн \n\nДоставка:ПОВНА ОПЛАТА-Нова пошта \n\nПродавець - @kvasesdast✅\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14377663077532002",
+   "photos": [
+    "AgACAgIAAxkBAAIEWmsfN0yZnOLawTE_le-_1-t6-go8AAKHKWsbuyPYSDnbYWaZaahRAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEW2sfN0yXXWneKx34oQPpno1FFXrrAAKIKWsbuyPYSJPBT6H3JbqOAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEXGsfN0zSYC9pu44EFF0dqnN0nSbEAAKJKWsbuyPYSB7XmrpZvuvPAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEXWsfN0yXS-Jt-zJs1KmlKC_VJLwIAAKKKWsbuyPYSIZGg2COZpcSAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEXmsfN0z60mS5hNCKQHm4IxJXaRn3AAKLKWsbuyPYSK4i_whdf8hWAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEX2sfN0zEtUgRT0d-keHR_0LrPrDPAAKMKWsbuyPYSI4m-CNs7kkDAQADAgADeQADPQQ"
    ]
   }
  ],
