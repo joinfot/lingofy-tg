@@ -1,5 +1,5 @@
 {
- "offset": 848821904,
+ "offset": 848821908,
  "buys": [
   {
    "id": 1,
@@ -1041,6 +1041,28 @@
     "AgACAgIAAxkBAAIERGsfNrl73Mw4AAFU022jDsZYP4w_SAAC8iVrG4nnqUh6iOPCagHGSwEAAwIAA3kAAz0E",
     "AgACAgIAAxkBAAIERWsfNrm2RjuxdcxX6GOq7Jv1h1tCAALzJWsbieepSDruAAHvwJvVYQEAAwIAA3kAAz0E",
     "AgACAgIAAxkBAAIERmsfNrnWy2DOTVqgH-LjhVm0E3BhAAL0JWsbieepSBiqg8Dr6EmaAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 43,
+   "uid": "848821904",
+   "ts": "2026-12-14T01:23:37+01:00",
+   "date": "2026-12-14",
+   "name": "Ralph Lauren",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIESmsfNwnu5_phUNv1vDFQia3fB5cgAAKMJmsbXLrQSEcXCRDe5A5FAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Ralph Lauren\n\nРозмір: os\nСтан: 10/10\n\nСтарт: 100 грн\nКрок: 50 грн\n\nДоставка: \nНова пошта, укрпошта, олх-немає\nОплата на карту Monobank\nВсі питання задавайте до першої ставки\n\nПродавець — @naybudea✅\n\nЗакінчення аукціону вважається через 24 годин після останньої ставки, але не раніше 48 від старту аукціону.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14377662536531242",
+   "photos": [
+    "AgACAgIAAxkBAAIESmsfNwnu5_phUNv1vDFQia3fB5cgAAKMJmsbXLrQSEcXCRDe5A5FAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIES2sfNwmrNTaFDNjL_0_F95gteSpcAAKNJmsbXLrQSP10hmK_bN5-AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIETGsfNwkWceYQ5HHxgjqkXfmBKd6UAAKOJmsbXLrQSFmf4qi-9nnYAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIETWsfNwkNBHUHWq10ph5Sjl-Cw1ZfAAKPJmsbXLrQSHBDtfYuTgQAAQEAAwIAA3kAAz0E"
    ]
   }
  ],
