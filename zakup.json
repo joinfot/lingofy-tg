@@ -1,5 +1,5 @@
 {
- "offset": 848821939,
+ "offset": 848821947,
  "buys": [
   {
    "id": 1,
@@ -1161,6 +1161,32 @@
     "AgACAgIAAxkBAAIEcmsgd8GKQVP7mvzyPA_sPrUp1uVoAAJhKGsbzS_YSHawvTIOI5KAAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEc2sgd8FAnTDga5rk1lyAQkwzizJQAAJiKGsbzS_YSOgJ59afS_zcAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEdGsgd8EBF_3g0MZ0r7Oc1VmfaqJOAAJjKGsbzS_YSJZGv8sYMmsAAQEAAwIAA3kAAz0E"
+   ]
+  },
+  {
+   "id": 48,
+   "uid": "848821939",
+   "ts": "2026-12-15T00:13:14+01:00",
+   "date": "2026-12-15",
+   "name": "Шорти ORTOVOX",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEeGsgeApQxuN41V1SbsW59HTye5-dAAKTJGsb86XZSDW1ps7MzaAOAQADAgADeQADPQQ",
+   "link": null,
+   "src": "OUTDOOR 🏔️ AUCTION",
+   "raw": "Шорти ORTOVOX \n\nРозмір:LARGE \nСтан:8/10, на фото\n\nСтарт:200\nКрок:50,100\n\nДоставка: Нова Пошта, повна оплата \n\nПродавець:@rubachok665✅\n\nКінець аукціону через 24 години після останньої ставки \n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14378319953058418",
+   "photos": [
+    "AgACAgIAAxkBAAIEeGsgeApQxuN41V1SbsW59HTye5-dAAKTJGsb86XZSDW1ps7MzaAOAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEeWsgeAog6kdG2thN7J_ad7wMjkRgAAKUJGsb86XZSBHuQjsNpOX3AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEemsgeArOYNBmfMJ0owSJjY7h9qVeAAKVJGsb86XZSIQKgqyh-XV8AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEe2sgeArH51p8KZzwR4zicd1YtGmUAAKWJGsb86XZSFIwYE1rPYXbAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEfGsgeAq0QlpA2oc9SpOX6bEjXfayAAKXJGsb86XZSOznwPhE_rk6AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEfWsgeAqG1MGaq_ueQ8-g6WQZ7jHSAAKYJGsb86XZSNFxJvIaWE2fAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEfmsgeAovL060YsLpIp1JByk4ItJ1AAKZJGsb86XZSBJcrMmIE54WAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEf2sgeArAB4M7AnWL3pOykJyzfYNHAAKaJGsb86XZSPeRoqxEcu5-AQADAgADeQADPQQ"
    ]
   }
  ],
