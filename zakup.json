@@ -1,5 +1,5 @@
 {
- "offset": 848821932,
+ "offset": 848821933,
  "buys": [
   {
    "id": 1,
@@ -1118,14 +1118,14 @@
    "ts": "2026-12-15T00:11:04+01:00",
    "date": "2026-12-15",
    "name": "Dynafit Speed Up",
-   "price": null,
+   "price": 1000.0,
    "cur": "UAH",
    "code": null,
    "photo": "AgACAgIAAxkBAAIEY2sgd4gb7P6CZBtUNXlK537BUbdwAAIVJWsbvTTISNNVudxVElKLAQADAgADeQADPQQ",
    "link": null,
    "src": "OUTDOOR 🏔️ AUCTION",
    "raw": "Dynafit Speed Up\n\nРозмір: S/M\nСтан: чудовий\n\nСтарт: 350 грн\nКрок: 50 і більше грн\n\nДоставка: повна оплата — Укрпошта / Нова пошта; накладний відсутній\n\nПродавець — @sergkopa ✅\n\nКінець аукціону через 24 години після останньої ставки, Але не раніше 72 годин від старту\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
-   "eur": null,
+   "eur": 20.24,
    "mgid": "14378318917064650",
    "photos": [
     "AgACAgIAAxkBAAIEY2sgd4gb7P6CZBtUNXlK537BUbdwAAIVJWsbvTTISNNVudxVElKLAQADAgADeQADPQQ",
@@ -1142,8 +1142,8 @@
   }
  ],
  "fx": {
-  "t": 1797207743.7033575,
-  "rate": 49.4511
+  "t": 1797289874.4751465,
+  "rate": 49.3998
  },
  "src_cur": {
   "LUXURY 💍 AUCTION": "UAH",
