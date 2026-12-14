@@ -1,5 +1,5 @@
 {
- "offset": 848821933,
+ "offset": 848821938,
  "buys": [
   {
    "id": 1,
@@ -1138,6 +1138,29 @@
     "AgACAgIAAxkBAAIEamsgd4hO-XJ5mw7aCifwqDwh1w2MAAIdJWsbvTTISKSStX7SGez4AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEa2sgd4iIIof8ZJNaup9ehDEVHwlQAAIeJWsbvTTISNc0Ba6bv_uxAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEbGsgd4jq9ScPRwMNSG90qzUG9BkGAAIfJWsbvTTISEnmELD-BC-vAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 47,
+   "uid": "848821933",
+   "ts": "2026-12-15T00:12:01+01:00",
+   "date": "2026-12-15",
+   "name": "Arcteryx",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEcGsgd8HoIm0D64hCyTHGba_qxGiqAAJfKGsbzS_YSCn0oxLsgl7kAQADAgADeQADPQQ",
+   "link": null,
+   "src": "OUTDOOR 🏔️ AUCTION",
+   "raw": "Arcteryx\n\nРозмір: жіночий M\nСтан: хороший, мінімальні сліди використання\n\nСтарт: 300 грн\nКрок: 50+ грн\n\nДоставка: \nНаложка по передоплаті, нова почта.\nПовна оплата укр почта, нова почта.\n\nПродавець — @anat11_10 ✅\n\nКінець аукціону рахується після 24 годин після останньої ставки, але не раніше 72 годин із моменту публікації\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14378319373085882",
+   "photos": [
+    "AgACAgIAAxkBAAIEcGsgd8HoIm0D64hCyTHGba_qxGiqAAJfKGsbzS_YSCn0oxLsgl7kAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEcWsgd8Eq_JdwCYeWWVojTePugiFaAAJgKGsbzS_YSJiuM5nIEA3tAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEcmsgd8GKQVP7mvzyPA_sPrUp1uVoAAJhKGsbzS_YSHawvTIOI5KAAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEc2sgd8FAnTDga5rk1lyAQkwzizJQAAJiKGsbzS_YSOgJ59afS_zcAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEdGsgd8EBF_3g0MZ0r7Oc1VmfaqJOAAJjKGsbzS_YSJZGv8sYMmsAAQEAAwIAA3kAAz0E"
    ]
   }
  ],
