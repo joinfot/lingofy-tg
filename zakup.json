@@ -1,5 +1,5 @@
 {
- "offset": 848821994,
+ "offset": 848822001,
  "buys": [
   {
    "id": 1,
@@ -1318,6 +1318,31 @@
     "AgACAgIAAxkBAAIEtWsh0ZM8k4QPEI5cXms8OmJZ049RAAIXJWsbnxjgSOFd8GNh203mAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEtmsh0ZODEmckVeE1eManu2sbmnbhAAIYJWsbnxjgSBiG_HynKU5_AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEt2sh0ZOiX9WaLITbOf17T7iVUqvIAAIZJWsbnxjgSEW0zkZ82j_eAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 54,
+   "uid": "848821994",
+   "ts": "2026-12-16T00:53:01+01:00",
+   "date": "2026-12-16",
+   "name": "On Running On Climate",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEu2sh0t0KyMv61ovgmeYDjVo1-J4mAAI1KWsbFoToSNmvwoFobEY2AQADAgADdwADPQQ",
+   "link": null,
+   "src": "OUTDOOR 🏔️ AUCTION",
+   "raw": "On Running On Climate\n\nРозмір:L\nСтан: добрий(декілька затяжок)\n\nСтарт: 300 грн\nКрок: 50 грн, 100 грн\n\nДоставка: Тільки Повна оплата — Нова пошта / Укрпошта\n\nПродавець — @kabanov747 ✅\n\nКінець аукціону через 24 години після останньої ставки, але не раніше ніж через 72 години після початку аукціону\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14379030249584114",
+   "photos": [
+    "AgACAgIAAxkBAAIEu2sh0t0KyMv61ovgmeYDjVo1-J4mAAI1KWsbFoToSNmvwoFobEY2AQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEvGsh0t2fAn_1UcrTK0a0ZilnrtnCAAI2KWsbFoToSHf5iP3onNZ1AQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEvWsh0t0qzMsR9_uAJ226iR9IQRy8AAI3KWsbFoToSBNes1JW40DgAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEvmsh0t2xveW34J6Hdlo_CTOnrM6bAAI4KWsbFoToSHiTdcKozCzpAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEv2sh0t3CTjTB7rzAxYBJCDVleeuEAAI5KWsbFoToSEnJFOilE258AQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEwGsh0t2gPxc2rykCWvolauGEgoHXAAI6KWsbFoToSN2eWe68IZQVAQADAgADdwADPQQ",
+    "AgACAgIAAxkBAAIEwWsh0t0mYuYuMl0lsSATcDq3ESwhAAI7KWsbFoToSH3tpAnn1qY0AQADAgADdwADPQQ"
    ]
   }
  ],
