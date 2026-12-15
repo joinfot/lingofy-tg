@@ -1,5 +1,5 @@
 {
- "offset": 848821967,
+ "offset": 848821972,
  "buys": [
   {
    "id": 1,
@@ -1240,6 +1240,29 @@
     "AgACAgIAAxkBAAIElGsgeOX6BvVqQ3bP6SGxP_a0SXLFAALvJGsb8hLgSJ5_MsLcDlZaAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIElWsgeOVIc6G190r5wLePtNlL3ovmAALwJGsb8hLgSJ47SO6zR04kAQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIElmsgeOWkyVbLJW_z7GRF_ejtDhGRAALxJGsb8hLgSITM_vJu_DF4AQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 51,
+   "uid": "848821967",
+   "ts": "2026-12-16T00:46:40+01:00",
+   "date": "2026-12-16",
+   "name": "Dries Van Noten",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIEmmsh0WBkkhOQFfGREqNAdF0FdBCiAAL6KmsboknISGJZhZ9scM1LAQADAgADeQADPQQ",
+   "link": null,
+   "src": "LUXURY 💍 AUCTION",
+   "raw": "Dries Van Noten\n\nРозмір: 42\nСтан: 9/10 (доволі гарний, потрібне прання, відео прикріпив в коментарях)\n\nСтарт: 250 грн\nКрок: 50,100\n\nДоставка: \nПовна оплата — Нова пошта\nНаложка: немає\n\nПродавець — @Highssjwmdbd✅\n\nКінець аукціону через 24 години після останньої ставки.\n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14379027203617146",
+   "photos": [
+    "AgACAgIAAxkBAAIEmmsh0WBkkhOQFfGREqNAdF0FdBCiAAL6KmsboknISGJZhZ9scM1LAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEm2sh0WCkatqCrm36Qok5m7ompSBfAAL7KmsboknISPeV5FfwnehxAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEnGsh0WDuLFDnRrN2ba9xLGe904PlAAL8KmsboknISBMhq6dtSLauAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEnWsh0WCMamXLyjAlzfXlIISWdixmAAL9KmsboknISLzNiRNZwjUeAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEnmsh0WBqSZSfINczmYeYn28fjfGDAAL-KmsboknISLc9WHVQZnadAQADAgADeQADPQQ"
    ]
   }
  ],
