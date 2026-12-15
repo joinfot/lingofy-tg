@@ -1,5 +1,5 @@
 {
- "offset": 848821983,
+ "offset": 848821993,
  "buys": [
   {
    "id": 1,
@@ -1290,6 +1290,34 @@
     "AgACAgIAAxkBAAIEqGsh0YTTe1rSUlKFS653w5IsoPUQAAK4PGsbFZ3hSHdTJp_d1zH4AQADAgADeQADPQQ",
     "AgACAgIAAxkBAAIEqWsh0YQNvwAB7D3i3Qk6Heoodc_h1wACuTxrGxWd4UirqwABKWmhokMBAAMCAAN5AAM9BA",
     "AgACAgIAAxkBAAIEqmsh0YSYEEciimrCS5H8tezTZzc8AAK6PGsbFZ3hSBNy70hXGQUJAQADAgADeQADPQQ"
+   ]
+  },
+  {
+   "id": 53,
+   "uid": "848821983",
+   "ts": "2026-12-16T00:47:31+01:00",
+   "date": "2026-12-16",
+   "name": "Rochas Paris",
+   "price": null,
+   "cur": "UAH",
+   "code": null,
+   "photo": "AgACAgIAAxkBAAIErmsh0ZPZAAFs3QT8jQF1C3KBcfpczgACECVrG58Y4EjuQTzXYtL0JAEAAwIAA3kAAz0E",
+   "link": null,
+   "src": "SNEAKERS 👟 AUCTION",
+   "raw": "Rochas Paris \n\nРозмір :  40\nСтан : чудовий \n\nСтарт: 100 грн\nКрок: 100 + грн\n\nДоставка : повна оплата - Укрпошта/Нова Пошта;\nНаложки немає.\n\nПродавець - @osvedomiteL✅\n\nКінець аукціону через 24 години після останньої ставки. \n\nЗАЛИТИ ЛОТ | ЧАТ | ПРАВИЛА",
+   "eur": null,
+   "mgid": "14379027610611498",
+   "photos": [
+    "AgACAgIAAxkBAAIErmsh0ZPZAAFs3QT8jQF1C3KBcfpczgACECVrG58Y4EjuQTzXYtL0JAEAAwIAA3kAAz0E",
+    "AgACAgIAAxkBAAIEr2sh0ZPkyEoqDFvrWmcdzc3yGXZcAAIRJWsbnxjgSCYhexD9VLXiAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEsGsh0ZPdNQbOrNZPbcE4V4QcUHiSAAISJWsbnxjgSBF4r7oE1IB5AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEsWsh0ZM7DaHIDAFUS-hHr5xzzv3eAAITJWsbnxjgSDvVkyGVelgKAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEsmsh0ZN71PZzf6ZMbvewT7wMX6IVAAIUJWsbnxjgSGjzu0CE4myJAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEs2sh0ZP3mtrE3yxYJyXHc3GNmm7IAAIVJWsbnxjgSJ-40IM1ntmvAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEtGsh0ZNgQZajrdhqXw3LWmK-LVoFAAIWJWsbnxjgSBLnYkUMWe2fAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEtWsh0ZM8k4QPEI5cXms8OmJZ049RAAIXJWsbnxjgSOFd8GNh203mAQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEtmsh0ZODEmckVeE1eManu2sbmnbhAAIYJWsbnxjgSBiG_HynKU5_AQADAgADeQADPQQ",
+    "AgACAgIAAxkBAAIEt2sh0ZOiX9WaLITbOf17T7iVUqvIAAIZJWsbnxjgSEW0zkZ82j_eAQADAgADeQADPQQ"
    ]
   }
  ],
